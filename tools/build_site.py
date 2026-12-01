@@ -82,6 +82,9 @@ JS = r"""
 (function(){
 var root=document.documentElement;
 try{var s=localStorage.getItem('theme');if(s)root.setAttribute('data-theme',s);}catch(e){}
+var SI=window.SI||{};
+function hit(el,v){if(!v)return true;var hay=(el.getAttribute('data-t')||'')+' '+(SI[el.getAttribute('data-c')]||'');
+ return v.split(/\s+/).every(function(w){return hay.indexOf(w)>=0});}
 function $(q,c){return (c||document).querySelector(q)}function $$(q,c){return Array.prototype.slice.call((c||document).querySelectorAll(q))}
 var tb=$('#theme');if(tb)tb.addEventListener('click',function(){
  var cur=root.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
@@ -90,11 +93,11 @@ var mb=$('.menu');if(mb)mb.addEventListener('click',function(){$('.side').classL
 var pb=$('#print');if(pb)pb.addEventListener('click',function(){window.print();});
 var q=$('#q');if(q){var opened=$$('.side details').map(function(d){return d.open});
  q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),n=0;
-  $$('.side details').forEach(function(d,i){var any=false;$$('a.c',d).forEach(function(a){var ok=!v||a.getAttribute('data-t').indexOf(v)>=0;a.classList.toggle('hide',!ok);if(ok){any=true;n++;}});
+  $$('.side details').forEach(function(d,i){var any=false;$$('a.c',d).forEach(function(a){var ok=hit(a,v);a.classList.toggle('hide',!ok);if(ok){any=true;n++;}});
    d.classList.toggle('hide',!any);d.open=v?any:opened[i];});
   var none=$('.side .none');if(none)none.style.display=n?'none':'block';});}
 var hq=$('#hq');if(hq)hq.addEventListener('input',function(){var v=hq.value.trim().toLowerCase();
- $$('.semcard').forEach(function(c){var any=false;$$('.ci',c).forEach(function(r){var ok=!v||r.getAttribute('data-t').indexOf(v)>=0;r.classList.toggle('hide',!ok);if(ok)any=true;});c.classList.toggle('hide',!any);});
+ $$('.semcard').forEach(function(c){var any=false;$$('.ci',c).forEach(function(r){var ok=hit(r,v);r.classList.toggle('hide',!ok);if(ok)any=true;});c.classList.toggle('hide',!any);});
  var hn=$('#hnone');if(hn)hn.classList.toggle('hide',$$('.semcard:not(.hide)').length>0);});
 var tq=$('#tq');if(tq)tq.addEventListener('input',function(){var v=tq.value.trim().toLowerCase();
  $$('tr[data-t]').forEach(function(r){r.classList.toggle('hide',!!v&&r.getAttribute('data-t').indexOf(v)<0);});});
@@ -156,6 +159,18 @@ def build_site(ROOT, SEM, COURSES, SERVICE, read, md_to_html, section, rows_of, 
         shutil.copy(docx_path, os.path.join(site, 'downloads', os.path.basename(docx_path)))
         docx_rel = 'downloads/' + os.path.basename(docx_path)
 
+    import json
+    stop = set('the and for with from that this are was not all each one two has have may can its into per over than then also only more most such used use uses using will must they their them which what when where who how any both own out off via'.split())
+    idx = {}
+    for c, (title, text) in COURSES.items():
+        words = re.findall(r'[a-z0-9][a-z0-9+#./-]*[a-z0-9+#]|[a-z0-9]', text.lower())
+        seen = []
+        for w in words:
+            if len(w) > 1 and w not in stop and w not in seen:
+                seen.append(w)
+        idx[c] = ' '.join(seen)
+    open(os.path.join(site, 'search-index.js'), 'w', encoding='utf-8').write('window.SI=' + json.dumps(idx, ensure_ascii=False) + ';')
+
     plan = read('00-revised-plan.md')
     conv = md_to_html
     order = [c for _, codes in SEM for c in codes]
@@ -192,8 +207,7 @@ def build_site(ROOT, SEM, COURSES, SERVICE, read, md_to_html, section, rows_of, 
 
     def keywords(code):
         t = COURSES[code][1]
-        k = section_text(t, 'What changes') + ' ' + section(t, 'g')
-        return re.sub(r'[^a-z0-9+#. ]+', ' ', k.lower())[:280]
+        return ''  # full-text search uses search-index.js
 
     def section_text(t, name):
         m = re.search(r'^## %s\s*$(.*?)(?=^## |\Z)' % re.escape(name), t, re.S | re.M)
@@ -216,8 +230,8 @@ def build_site(ROOT, SEM, COURSES, SERVICE, read, md_to_html, section, rows_of, 
                     ' on' if active == 'semester-%s.html' % num.group(1) else '', E(label.lower()), up, num.group(1), num.group(1)))
             for c in codes:
                 f = 'courses/%s.html' % c
-                o.append('<a class="c%s" data-t="%s" href="%s%s"><code>%s</code>%s</a>' % (
-                    ' on' if active == f else '', E((c + ' ' + COURSES[c][0]).lower() + ' ' + keywords(c)), up, f, c, E(COURSES[c][0])))
+                o.append('<a class="c%s" data-c="%s" data-t="%s" href="%s%s"><code>%s</code>%s</a>' % (
+                    ' on' if active == f else '', c, E((c + ' ' + COURSES[c][0]).lower()), up, f, c, E(COURSES[c][0])))
             o.append('</details>')
         o.append('<details%s><summary>Other departments</summary>' % (' open' if active.startswith('service-') else ''))
         for slug, name in SERVICE:
@@ -246,9 +260,9 @@ def build_site(ROOT, SEM, COURSES, SERVICE, read, md_to_html, section, rows_of, 
             '<div class="draft">Draft for department review, 1 December 2026. Not an official university document.</div></header>'
             '<div class="layout">%s<main>%s<div class="cols%s"><div>%s%s'
             '<footer>Built from the Markdown sources in <code>curriculum/transition</code>. Course titles, codes, credit hours and contact hours are those of the current syllabus.</footer>'
-            '</div>%s</div></main></div><script>%s</script></body></html>'
+            '</div>%s</div></main></div><script src="%ssearch-index.js"></script><script>%s</script></body></html>'
         ) % (E(title), CSS, up, links, sidebar(fname, up), ('<div class="crumb">%s</div>' % crumb) if crumb else '',
-             '' if toc else ' one', tools_html, body, toc_html, JS)
+             '' if toc else ' one', tools_html, body, toc_html, up, JS)
         open(os.path.join(site, fname), 'w', encoding='utf-8').write(doc)
 
     def toc_of(h):
@@ -271,8 +285,8 @@ def build_site(ROOT, SEM, COURSES, SERVICE, read, md_to_html, section, rows_of, 
             if not sp:
                 tag += '<span class="tag">university course, unchanged</span>'
         t = '<a href="%s">%s</a>' % (link, E(title)) if link else E(title)
-        return '<div class="ci%s" data-t="%s"><code>%s</code><span class="t">%s%s</span><span class="n">%s cr · %s h</span></div>' % (
-            cls, E((code + ' ' + title).lower() + ' ' + (keywords(code) if code in COURSES else '')), code, t, tag, cr, hrs if 'week' in hrs else hrs)
+        return '<div class="ci%s" data-c="%s" data-t="%s"><code>%s</code><span class="t">%s%s</span><span class="n">%s cr · %s h</span></div>' % (
+            cls, code, E((code + ' ' + title).lower()), code, t, tag, cr, hrs)
 
     # ---- home
     crs = [float(s[1]) for s in semesters]
