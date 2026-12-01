@@ -285,8 +285,8 @@ def build_site(ROOT, SEM, COURSES, SERVICE, read, md_to_html, section, rows_of, 
             if not sp:
                 tag += '<span class="tag">university course, unchanged</span>'
         t = '<a href="%s">%s</a>' % (link, E(title)) if link else E(title)
-        return '<div class="ci%s" data-c="%s" data-t="%s"><code>%s</code><span class="t">%s%s</span><span class="n">%s cr · %s h</span></div>' % (
-            cls, code, E((code + ' ' + title).lower()), code, t, tag, cr, hrs)
+        return '<div class="ci%s" data-c="%s" data-t="%s"><code>%s</code><span class="t">%s%s</span><span class="n">%s cr · %s</span></div>' % (
+            cls, code, E((code + ' ' + title).lower()), code, t, tag, cr, (hrs + ' h') if re.match(r'^[\d.]+$', hrs) else 'no classes')
 
     # ---- home
     crs = [float(s[1]) for s in semesters]
@@ -312,7 +312,7 @@ def build_site(ROOT, SEM, COURSES, SERVICE, read, md_to_html, section, rows_of, 
          '<h2 id="semesters">Semester by semester</h2><p>Select a course for its full synopsis, or a semester for its overview.</p>',
          '<p id="hnone" class="hide">No course matches that search.</p><div class="grid semgrid">']
     for n, cr, hrs, rows in semesters:
-        b.append('<div class="card semcard"><h3><a href="semester-%d.html">Semester %d</a></h3><div class="meta">%s credits · %s contact hours a week</div>%s</div>' % (
+        b.append('<div class="card semcard"><h3><a href="semester-%d.html">Semester %d</a></h3><div class="meta">%s credits · %s class hours a week</div>%s</div>' % (
             n, n, cr, hrs, ''.join(course_item(r) for r in rows)))
     b.append('</div><h2 id="moves">What moved, and why</h2><div class="table-wrap"><table><thead><tr><th>Course</th><th>Semester</th><th>Reason</th></tr></thead><tbody>')
     for r in moves:
@@ -323,7 +323,7 @@ def build_site(ROOT, SEM, COURSES, SERVICE, read, md_to_html, section, rows_of, 
 
     # ---- semester pages
     for n, cr, hrs, rows in semesters:
-        b = ['<h1>Semester %d</h1><div class="chips"><div class="chip"><small>Credits</small>%s</div><div class="chip"><small>Contact hours a week</small>%s</div><div class="chip"><small>Courses</small>%d</div></div>' % (n, cr, hrs, len(rows)),
+        b = ['<h1>Semester %d</h1><div class="chips"><div class="chip"><small>Credits</small>%s</div><div class="chip"><small>Class hours a week</small>%s</div><div class="chip"><small>Courses</small>%d</div></div>' % (n, cr, hrs, len(rows)),
              '<div class="card">%s</div>' % ''.join(course_item(r) for r in rows), '<h2 id="courses">What changes in each course</h2>']
         toc = [('courses', 'What changes in each course')]
         for r in rows:

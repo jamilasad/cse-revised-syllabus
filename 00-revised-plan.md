@@ -31,7 +31,7 @@ Decisions given by the department for this plan:
 
 ## 2. Revised semester plan
 
-Cr = credit hours, h = contact hours per week. **Moved** marks a course that changes semester.
+Cr = credit hours, h = scheduled class hours per week. **Moved** marks a course that changes semester. Field Work, Project/Thesis and General Viva have no scheduled classes (–): the course list of the current syllabus shows 2 + 6 hours for Project/Thesis and 1 hour for General Viva, which are supervision time, so they are left out of the weekly hours here.
 
 ### Semester 1 — 19 cr, 25 h
 
@@ -47,22 +47,22 @@ Cr = credit hours, h = contact hours per week. **Moved** marks a course that cha
 | UREL-1106 | Advanced English | 2 | 3 | |
 | UREM-1101 | Text of Ethics and Morality | 1 | 2 | |
 
-### Semester 2 — 22.5 cr, 28 h
+### Semester 2 — 21.5 cr, 27 h
 
 | Code | Course | Cr | h | Note |
 |---|---|---|---|---|
 | CSE-1221 | Computer Programming 2 | 3 | 3 | |
 | CSE-1222 | Computer Programming 2 Lab | 1.5 | 3 | |
-| CSE-1223 | Discrete Mathematics | 3 | 3 | |
 | CSE-1230 | Competitive Programming 1 | 1 | 2 | |
 | EEE-1221 | Electronics | 3 | 3 | |
 | EEE-1222 | Electronics Lab | 1.5 | 3 | |
 | MATH-1207 | Mathematics II (Geometry and Differential Equations) | 3 | 3 | |
 | PHY-1201 | Physics II (Electromagnetism, Optics and Modern Physics) | 3 | 3 | |
 | PHY-1204 | Physics II Lab | 1.5 | 3 | |
+| ACC-2401 | Financial and Managerial Accounting | 2 | 2 | **Moved** from semester 6 |
 | URED-1201 | Basic Principles of Islam ('Aqidah + 'Ibadah) | 2 | 2 | |
 
-### Semester 3 — 20.5 cr, 27 h
+### Semester 3 — 19.5 cr, 25 h
 
 | Code | Course | Cr | h | Note |
 |---|---|---|---|---|
@@ -71,10 +71,9 @@ Cr = credit hours, h = contact hours per week. **Moved** marks a course that cha
 | CSE-2323 | Digital Logic Design | 3 | 3 | |
 | CSE-2324 | Digital Logic Design Lab | 1.5 | 3 | |
 | CSE-2340 | Software Development 1 | 2 | 4 | |
-| CSE-4750 | Technical Writing and Presentation | 1 | 2 | **Moved** from semester 7 |
+| CSE-1223 | Discrete Mathematics | 3 | 3 | **Moved** from semester 2 |
 | MATH-2307 | Mathematics III (Matrices, Linear System of Equations and Vector Analysis) | 3 | 3 | |
 | STAT-2311 | Probability and Statistics | 2 | 2 | |
-| CHEM-2301 | Chemistry | 3 | 3 | |
 | URED-2302 | Sciences of Quran and Hadith | 1 | 2 | |
 
 ### Semester 4 — 19.5 cr, 26 h
@@ -107,7 +106,7 @@ Cr = credit hours, h = contact hours per week. **Moved** marks a course that cha
 | EEE-2422 | Electrical Drives and Instrumentation Lab | 1 | 2 | **Moved** from semester 4 |
 | URED-3503 | Introduction to Political Thoughts and Social Behavior | 1 | 2 | |
 
-### Semester 6 — 19.5 cr, 25 h
+### Semester 6 — 20.5 cr, 26 h
 
 | Code | Course | Cr | h | Note |
 |---|---|---|---|---|
@@ -117,12 +116,12 @@ Cr = credit hours, h = contact hours per week. **Moved** marks a course that cha
 | CSE-3634 | Computer Networks Lab | 1.5 | 3 | |
 | CSE-3641 | Software Engineering | 3 | 3 | |
 | CSE-3642 | Software Engineering Lab | 1 | 2 | |
-| CSE-3644 | Software Development 2 Lab | 1 | 2 | |
 | CSE-2427 | Theory of Computation | 3 | 3 | **Moved** from semester 4 |
-| ACC-2401 | Financial and Managerial Accounting | 2 | 2 | |
+| CSE-4750 | Technical Writing and Presentation | 1 | 2 | **Moved** from semester 7 |
+| CHEM-2301 | Chemistry | 3 | 3 | **Moved** from semester 3 |
 | URED-3604 | Life and Teachings of Prophet Muhammad (SAAS) | 1 | 2 | |
 
-### Semester 7 — 21 cr, 26 h
+### Semester 7 — 23 cr, 26 h
 
 | Code | Course | Cr | h | Note |
 |---|---|---|---|---|
@@ -133,13 +132,15 @@ Cr = credit hours, h = contact hours per week. **Moved** marks a course that cha
 | CSE-4741 | Computer Graphics | 3 | 3 | |
 | CSE-4742 | Computer Graphics Lab | 1 | 2 | |
 | CSE-4747 | Mathematical Analysis for Computer Science | 3 | 3 | |
+| CSE-3644 | Software Development 2 Lab | 1 | 2 | **Moved** from semester 6 |
 | CSE-48xy | Option 1 | 3 | 3 | **Moved** from semester 8 |
 | CSE-48xy | Option 1 Lab | 1 | 2 | **Moved** from semester 8 |
-| CSE-4708 | Field Work | 1 | 3 weeks | |
-| CSE-4800 | Project / Thesis (part 1) | 1 | 2 | |
+| CSE-4708 | Field Work | 1 | – | Three-week block |
+| CSE-4800 | Project / Thesis (part 1) | 1 | – | |
+| CSE-4822 | General Viva | 1 | – | **Moved** from semester 8 |
 | URIH-4701 | A Survey of Islamic History and Culture | 1 | 2 | |
 
-### Semester 8 — 20 cr, 25 h
+### Semester 8 — 19 cr, 18 h
 
 | Code | Course | Cr | h | Note |
 |---|---|---|---|---|
@@ -150,32 +151,36 @@ Cr = credit hours, h = contact hours per week. **Moved** marks a course that cha
 | CSE-48xy | Option 3 Lab | 1 | 2 | |
 | ECON-3501 | Principles of Economics | 2 | 2 | **Moved** from semester 7 |
 | MGT-3601 | Industrial Management | 2 | 2 | |
-| CSE-4800 | Project / Thesis (part 2) | 3 | 6 | |
-| CSE-4822 | General Viva | 1 | 1 | |
+| CSE-4800 | Project / Thesis (part 2) | 3 | – | |
 | URHE-4801 | History of the Emergence of Bangladesh | 2 | 2 | |
 
 ### Load before and after
 
-| Semester | Current cr | Current h | Revised cr | Revised h |
+Class hours count scheduled classes only, on both sides (the current figures leave out the 8 supervision hours of Project/Thesis and the 1 hour of General Viva, as the revised ones do).
+
+| Semester | Current cr | Current class h | Revised cr | Revised class h |
 |---|---|---|---|---|
 | 1 | 18 | 23 | 19 | 25 |
-| 2 | 22.5 | 28 | 22.5 | 28 |
-| 3 | 19.5 | 25 | 20.5 | 27 |
+| 2 | 22.5 | 28 | 21.5 | 27 |
+| 3 | 19.5 | 25 | 19.5 | 25 |
 | 4 | 21.5 | 27 | 19.5 | 26 |
 | 5 | 20 | 25 | 21 | 25 |
-| 6 | 20.5 | 27 | 19.5 | 25 |
-| 7 | 19 | 24 | 21 | 26 |
-| 8 | 22 | 28 | 20 | 25 |
-| **Total** | **163** | **207** | **163** | **207** |
+| 6 | 20.5 | 27 | 20.5 | 26 |
+| 7 | 19 | 22 | 23 | 26 |
+| 8 | 22 | 21 | 19 | 18 |
+| **Total** | **163** | **198** | **163** | **198** |
 
-Semesters 3 to 8 now sit within 19.5–21 credits and 25–27 hours, where they ranged from 19 to 22 credits and 24 to 28 hours. Semester 1 rises from 18 to 19 credits. Semester 2 is unchanged at 22.5 credits and 28 hours and remains the heaviest: the department decided to keep Discrete Mathematics there rather than add a fifth 3-credit theory course to the first semester.
+Semesters 1 to 7 now sit within 19–21.5 credits and 25–27 class hours a week. Semester 7 shows 23 credits, but 3 of them (Field Work, Project/Thesis part 1 and General Viva) have no scheduled classes, so its classroom load is 20 credits and 26 hours. Semester 8 is the lightest (18 class hours), leaving room for the thesis or project.
 
 ### Why each course moved
 
 | Course | From → To | Reason |
 |---|---|---|
+| ACC-2401 Financial and Managerial Accounting | 6 → 2 | Has no prerequisite; lightens semester 6 |
+| CSE-1223 Discrete Mathematics | 2 → 3 | Lightens semester 2; runs beside Data Structures and before Algorithms and Theory of Computation |
+| CHEM-2301 Chemistry | 3 → 6 | Has no prerequisite and nothing depends on it; makes room in semester 3 for Discrete Mathematics |
 | ME-2412 Engineering Drawing Lab | 4 → 1 | Has no prerequisite; frees a lab slot in semester 4 for web development and goes to the lightest semester |
-| CSE-4750 Technical Writing and Presentation | 7 → 3 | Students write READMEs, reports and present from the first project course (Software Development 1) instead of learning it one semester before graduation |
+| CSE-4750 Technical Writing and Presentation | 7 → 6 | Prepares students for research-paper and thesis writing as well as technical documentation, one semester before Project/Thesis starts; it ends with a draft proposal for CSE-4800 |
 | CSE-3532 Tools and Technologies for Internet Programming | 5 → 4 | Full-stack web skill by the end of year 2; runs beside Database Management Systems so both share one project |
 | CSE-4745/4746 Numerical Methods + Lab | 7 → 4 | Taught in Python; gives every student NumPy-level Python and the numerical basis of machine learning before Artificial Intelligence |
 | CSE-3635/3636 Artificial Intelligence + Lab | 6 → 5 | AI one semester earlier, so the team product in semester 6 can include an AI feature and the AI optional courses can build on it |
@@ -184,8 +189,10 @@ Semesters 3 to 8 now sit within 19.5–21 credits and 25–27 hours, where they 
 | CSE-3527/3528 Compiler + Lab | 5 → 7 | Makes room in semester 5 for Artificial Intelligence; follows Theory of Computation without a gap |
 | Option 1 + Lab | 8 → 7 | Spreads the three optional courses over the final year and lightens semester 8 |
 | ECON-3501 Principles of Economics | 7 → 8 | Balances the final year after Option 1 moves; sits beside Industrial Management |
+| CSE-3644 Software Development 2 Lab | 6 → 7 | The team product now runs over two semesters: Software Engineering Lab ships the first release in semester 6, and this lab adds the AI feature in semester 7 |
+| CSE-4822 General Viva | 8 → 7 | Becomes an industry-interview programme, held while students are applying for internships and jobs and before the final semester |
 
-No prerequisite listed in the current syllabus is broken by these moves.
+No prerequisite listed in the current syllabus is broken by these moves, with one accepted exception: Field Work lists Software Development 2 Lab as its prerequisite, and both are now in semester 7. The department accepts taking them in the same semester (decided 1 December 2026).
 
 ## 3. What each course now carries
 
@@ -197,32 +204,34 @@ The skills the current syllabus lacks are placed in existing courses as follows.
 | Debugging and unit testing | CSE-1122 (debugger), CSE-1222 (unit tests in C++) | CSE-2322, CSE-3532, CSE-3642 |
 | Problem solving | CSE-1230 | CSE-2322, CSE-2422, CSE-2430 (adds technical-interview drills) |
 | Python | CSE-2322 (last three weeks: the same structures in Python); STAT-2311 (recommended delivery) | CSE-4746 (NumPy, SciPy, Matplotlib), CSE-3636, AI optional courses |
-| Technical writing and presenting | CSE-4750 (semester 3) | Every project course; CSE-4800 |
+| Technical writing and presenting | Project READMEs and demonstrations in CSE-2340 and CSE-3532 | CSE-4750 (semester 6: technical documentation and research-paper writing, ending with a draft proposal); CSE-4800 |
 | Front-end web (HTML, CSS, JavaScript, React) | CSE-2340, following the department's revised plan V3.5 | CSE-3532, CSE-3644 |
 | Back-end web, TypeScript, REST APIs, authentication | CSE-3532 | CSE-3642, CSE-3644 |
 | SQL on PostgreSQL, indexing, query plans, NoSQL, caching | CSE-2423/2424 (shared project with CSE-3532) | CSE-3532, optional Distributed Database |
-| Requirements, modelling, UX prototyping, architecture | CSE-3529 | CSE-3641, CSE-3644 |
+| Requirements, modelling, UX prototyping, architecture | CSE-3529 | CSE-3641, CSE-3642 |
 | Agile delivery, code review, automated testing, CI/CD | CSE-3641/3642 | CSE-3644, CSE-4800, optional Software Quality Assurance |
 | Containers | CSE-3532 (using Docker), CSE-3632 (how containers work: namespaces, cgroups) | CSE-3642 (containerised deployment) |
-| Cloud deployment | CSE-3644 (deploying the team product) | CSE-3634 (cloud networking), optional Special Topic (Cloud Computing and DevOps) |
+| Cloud deployment | CSE-3642 (first release of the team product) | CSE-3644 (second release), CSE-3634 (cloud networking), optional Special Topic (Cloud Computing and DevOps) |
 | System design (caching, queues, load balancing, scaling) | CSE-3641 | Optional Distributed Database, optional Fault Tolerant System |
-| Mobile application development | CSE-3644 (teams may build cross-platform mobile) | CSE-4800 |
-| Machine learning, deep learning basics, LLMs, retrieval, agents | CSE-3635/3636 | CSE-3644 (AI feature in the product), AI optional courses |
+| Mobile application development | CSE-3642/3644 (teams may build a cross-platform mobile product) | CSE-4800 |
+| Machine learning, deep learning basics, LLMs, retrieval, agents | CSE-3635/3636 | CSE-3644 (semester 7: AI feature development in the team product, with evaluation, guardrails and cost control), AI optional courses |
 | Mathematics for machine learning and performance | CSE-4745/4746, CSE-4747 | AI optional courses |
 | Application security (OWASP Top 10), secure coding | CSE-3532 (basics), CSE-4743/4744 | CSE-4800 |
 | Modern microcontrollers, sensors, IoT | CSE-3523/3524, EEE-2421/2422 | Embedded optional courses |
 | Hardware description language | CSE-2324 (Verilog simulation) | CSE-3521 |
 | Industry experience | CSE-4708 (three-week industry-mentored work) | CSE-4800 |
+| Job-interview readiness | CSE-2430 (technical-interview drills) | CSE-4822 (industry-interview General Viva, semester 7) |
 | AI-assisted development with disclosure | CSE-2340 (project), CSE-3532 | All labs from semester 5 |
 
 ### Courses linked by a shared project
 
 | Semester | Courses | Shared work |
 |---|---|---|
-| 3 | CSE-2340 and CSE-4750 | The mini-projects of Software Development 1 are documented and presented in Technical Writing and Presentation |
 | 4 | CSE-2424 and CSE-3532 | One web application: schema and queries are marked in the database lab, API and deployment in Internet Programming |
-| 5 → 6 | CSE-3529 → CSE-3641, CSE-3642, CSE-3644 | The requirements and design produced in Systems Analysis and Design may be carried into the semester-6 team product |
-| 6 | CSE-3642 and CSE-3644 | One team product: Software Engineering Lab marks process, tests and pipeline; Software Development 2 Lab marks the product |
+| 5 → 6 | CSE-3529 → CSE-3641, CSE-3642 | The requirements and design produced in Systems Analysis and Design may be carried into the team product |
+| 6 → 7 | CSE-3642 → CSE-3644 | One team product over two semesters. Software Engineering Lab (semester 6) sets up backlog, architecture, tests and pipeline and deploys release 1 with an AI feature proposal; Software Development 2 Lab (semester 7) builds, evaluates and deploys the AI feature in release 2 |
+| 6 → 7 | CSE-4750 → CSE-4800 | The proposal drafted in Technical Writing and Presentation starts the thesis or project |
+| 7 | CSE-3644, CSE-4708 → CSE-4822 | The interview-style General Viva includes a deep-dive on the student's team product and Field Work |
 | 7 → 8 | CSE-4708 and CSE-4800 | Field Work may be done on the client or domain of the final-year project |
 
 ## 4. Optional courses: job-aligned bundles
@@ -246,31 +255,34 @@ The other titles on the optional list stay available but have no revised content
 
 **Use of AI tools.** Each synopsis states the permitted level, from no assistance in examinations and first-year programming labs to AI as the subject matter in the Artificial Intelligence Lab and the AI optional courses.
 
-**Repositories.** From Computer Programming 1 Lab onward, lab work is kept in the student's own Git repository. By graduation each student has public evidence of work: the Software Development 1 projects, the semester-4 web application, the semester-6 team product and the final-year project.
+**Repositories.** From Computer Programming 1 Lab onward, lab work is kept in the student's own Git repository. By graduation each student has public evidence of work: the Software Development 1 projects, the semester-4 web application, the two-semester team product (semesters 6–7) and the final-year project.
 
 ## 6. Bridging for batches already part-way through
 
 A batch follows the revised plan from the semester it enters in the first term the plan runs. Because some courses changed semester, each batch has a short list of adjustments so that no course is missed and none is repeated. Course codes are unchanged, so no equivalence table is needed for retakes.
 
-| Batch enters (first term) | Adjustment to the revised plan | Resulting load |
+| Batch enters (first term) | Adjustment to the revised plan | Resulting load (cr, class h) |
 |---|---|---|
 | Semester 1 | None | As section 2 |
-| Semester 2 | Takes Engineering Drawing Lab in semester 4 (it has moved to semester 1) | S4: 20.5 cr, 28 h |
-| Semester 3 | Takes Engineering Drawing Lab in semester 4 | S4: 20.5 cr, 28 h |
-| Semester 4 | Takes Engineering Drawing Lab in semester 4 and Technical Writing and Presentation in semester 6 | S4: 20.5 cr, 28 h. S6: 20.5 cr, 27 h |
-| Semester 5 | Has already passed Electrical Drives and Instrumentation (+ Lab) and Theory of Computation. In semester 5 takes Internet Programming and Technical Writing in their place; in semester 6 takes Numerical Methods (+ Lab) in place of Theory of Computation | S5: 21 cr, 27 h. S6: 19.5 cr, 26 h |
-| Semester 6 | Has already passed Theory of Computation and Compiler (+ Lab). In semester 6 takes Artificial Intelligence (+ Lab) in place of Theory of Computation; in semester 7 takes Numerical Methods (+ Lab) and Technical Writing in place of Compiler (+ Lab) | S6: 20.5 cr, 27 h. S7: 21 cr, 27 h |
-| Semester 7 | Has already passed Compiler (+ Lab). In semester 7 takes Numerical Methods (+ Lab) and Technical Writing in its place, and Option 1 (+ Lab); takes Principles of Economics in semester 8 | S7: 21 cr, 27 h. S8: 20 cr, 25 h |
-| Semester 8 | Has already passed Principles of Economics. Takes all three optional courses in semester 8 as today | S8: 22 cr, 28 h (as today) |
+| Semester 2 | Takes Engineering Drawing Lab in semester 4 (it has moved to semester 1) | S4: 20.5, 28 |
+| Semester 3 | Has passed Discrete Mathematics. Takes Financial and Managerial Accounting in semester 3 in its place, and Engineering Drawing Lab in semester 4 | S3: 18.5, 24. S4: 20.5, 28 |
+| Semester 4 | Has passed Chemistry. Takes Engineering Drawing Lab in semester 4, and Financial and Managerial Accounting in semester 6 in place of Chemistry | S4: 20.5, 28. S6: 19.5, 25 |
+| Semester 5 | Has passed Chemistry, Electrical Drives and Instrumentation (+ Lab) and Theory of Computation. Takes Internet Programming in semester 5; takes Financial and Managerial Accounting and Numerical Methods (+ Lab) in semester 6 | S5: 20, 25. S6: 19.5, 26 |
+| Semester 6 | Has passed Chemistry, Theory of Computation and Compiler (+ Lab). Takes Artificial Intelligence (+ Lab) and Financial and Managerial Accounting in semester 6; takes Numerical Methods (+ Lab) in semester 7 | S6: 20.5, 27. S7: 22, 25 |
+| Semester 7 | Has passed Compiler (+ Lab) and Software Development 2 Lab. Takes Numerical Methods (+ Lab) and Technical Writing and Presentation in semester 7 | S7: 22, 25 |
+| Semester 8 | Has passed Principles of Economics. Takes all three optional courses and General Viva in semester 8, as today | S8: 22, 21 (as today) |
+
+The general rule: a course the batch has already passed is skipped; a course it would otherwise miss is taken in the semester where the current syllabus places it. Two exceptions keep the load even: the semester-3 batch takes Accounting in semester 3, and the semester-5 batch takes Numerical Methods in semester 6.
 
 Content bridging:
 
 - **Python.** Batches entering semester 4 or later did not have the Python weeks of Data Structures Lab. Batches entering semester 5 or 6 also meet Artificial Intelligence Lab before Numerical Methods Lab. For these batches the department runs a short Python workshop (four sessions) in the first two weeks of the term, and Artificial Intelligence Lab extends its Python refresh to two weeks.
 - **Front-end web.** Batches that took Software Development 1 before its revised plan was adopted have not learned React. For those batches, Internet Programming spends its first three weeks on a React catch-up and shortens the MongoDB and OAuth units.
 - **Git.** Batches entering semester 3 or later did not meet Git in Computer Programming 1 Lab. Software Development 1 already teaches it; for later batches the first lab of the term in any project course includes a one-session Git catch-up.
+- **Team product.** Batches entering semester 6 or earlier follow the two-semester product. The semester-7 batch has already taken Software Development 2 Lab, so its General Viva project deep-dive uses its semester-6 product.
 - **Final-year students** (entering semester 7 or 8) gain the revised Security, Field Work, Project, optional-course and Ethics content, and Option 1 a semester earlier. They do not receive the revised semester 3–6 content; the optional bundles and the project requirements are where they catch up.
 
-Offerings in the first terms. In the first term some courses run for two semester levels at once: Engineering Drawing Lab (levels 1 and 4, for the first three terms), Internet Programming (4 and 5), Artificial Intelligence (5 and 6), Numerical Methods (4 and 7), Technical Writing (3, 5 and 7) and Option 1 (7 and 8). In the same term Theory of Computation, Compiler, Electrical Drives and Instrumentation and Principles of Economics have no regular cohort, which offsets most of the extra sections. The pattern settles within four terms.
+Offerings in the first terms. In the first term some courses run for more than one semester level at once: Engineering Drawing Lab (levels 1 and 4), Financial and Managerial Accounting (2, 3 and 6), Internet Programming (4 and 5), Numerical Methods (4, 6 and 7), Artificial Intelligence (5 and 6), Technical Writing and Presentation (6 and 7), Option 1 (7 and 8) and General Viva (7 and 8). In the same term Discrete Mathematics, Chemistry, Electrical Drives and Instrumentation, Theory of Computation, Compiler, Software Development 2 Lab and Principles of Economics have no regular cohort, which offsets most of the extra sections. The pattern settles within four terms.
 
 ## 7. What this plan cannot fix
 
@@ -278,7 +290,7 @@ The revised plan stays inside the current structure, so some aims of the new cur
 
 | Aim of the new curriculum | In the revised current syllabus |
 |---|---|
-| 142 credits, about 21 contact hours a week | Still 163 credits and about 26 hours a week; only the spread is evened out |
+| 142 credits, about 21 contact hours a week | Still 163 credits and about 25 class hours a week; only the spread is evened out |
 | Science and EEE limited to what computing needs | All courses stay; EEE content is re-aimed, other departments receive recommendations only |
 | Four-course tracks (16 credits) | Three optional courses (12 credits) in bundles |
 | A core cloud and distributed-systems course | Spread over Internet Programming, Operating Systems Lab, Software Engineering Lab and Software Development 2 Lab; full treatment only in the optional Special Topic |
@@ -299,7 +311,7 @@ The revised plan stays inside the current structure, so some aims of the new cur
 ## 9. Open points for the department
 
 1. **Approval route.** Content changes and semester moves need the Departmental Academic Committee; confirm whether the semester moves also need the Faculty or the Academic Council.
-2. **Semester 2 load.** Decided on 1 December 2026: Discrete Mathematics stays in semester 2 and Engineering Drawing Lab moves to semester 1. Semester 2 therefore stays at 22.5 credits and 28 hours. The even-load alternative (Discrete Mathematics in semester 1: 21 and 20.5 credits) was set aside because it gives first-semester students five 3-credit theory courses.
+2. **Semester placement decisions (1 December 2026).** Discrete Mathematics moves to semester 3, Financial and Managerial Accounting to semester 2, Chemistry to semester 6, Technical Writing and Presentation to semester 6 (as preparation for research writing), Software Development 2 Lab to semester 7 (second half of a two-semester team product focused on AI features) and General Viva to semester 7 (as an industry-interview programme). Field Work, Project/Thesis and General Viva have no scheduled class hours.
 3. **EEE courses.** The six EEE synopses are rewritten here. If the EEE department teaches them, its agreement is needed.
 4. **Other departments.** The notes in `service-courses/` are recommendations to Mathematics, Statistics, Physics, Chemistry, Mechanical Engineering and the business faculty; none is binding.
 5. **Software Development 1.** The synopsis follows the department's revised plan V3.5 (front-end web). Python therefore starts in Data Structures Lab (three weeks) and Numerical Methods Lab rather than in Software Development 1.
@@ -322,6 +334,6 @@ The revised plan stays inside the current structure, so some aims of the new cur
 12. **Pattern Recognition and Image Processing** lists Computer Graphics (semester 7) as a prerequisite, so it is taken in semester 8, not as Option 1.
 13. **Shared choices between courses.** Internet Programming and the Database lab must agree on one ORM (Prisma or Drizzle). The microcontroller lab and the Drives and Instrumentation lab share boards in semester 5 and need a common lab calendar.
 14. **Small budgets.** Software Development 2 Lab and the AI labs assume a shared department key or free tier for a language-model API; the cloud optional course assumes sandbox accounts.
-15. **Assessment pattern changes.** Internet Programming moves from a theory-style mark split to the lab pattern (it is a lab-only course). In Software Development 1 the six mini-project marks are adjusted by one or two marks each to fit the attendance 10 / continuous 40 / final 50 split; the plan V3.5 total of 40 for mini-projects is kept. General Viva gains two supervised mock vivas and a practice log (40 marks) before the panel viva (50 marks); if the university requires the viva to be a single final examination, the mock vivas become unmarked preparation.
+15. **Assessment pattern changes.** Internet Programming moves from a theory-style mark split to the lab pattern (it is a lab-only course). In Software Development 1 the six mini-project marks are adjusted by one or two marks each to fit the attendance 10 / continuous 40 / final 50 split; the plan V3.5 total of 40 for mini-projects is kept. General Viva becomes an industry-interview programme in semester 7: mock interviews and a CV and portfolio review make up the continuous marks, and panel interview rounds with industry interviewers the final 50; if the university requires the viva to be a single final examination, the mock interviews become unmarked preparation.
 16. **Defects in the current document found while writing.** STAT-2311 names a prerequisite (STAT-1201) that does not exist. Mathematics IV has the Z-transform in its title but not in its content. The synopsis headers of ACC-2401, ECON-3501 and MGT-3601 give semesters that disagree with the semester plan of the same document (this plan follows the semester plan). EEE-1222 is titled three different ways; the synopsis keeps "Electronics Lab". Several lab synopses show contact hours in the credit field; the synopses here use the course-list values. ISCED codes in the synopses of CSE-2323, CSE-3521 and CSE-3634 disagree with the course list. Digital Logic Design's prerequisite is EEE-1221 in its synopsis and the semester plan but EEE-1121 in the course list.
 17. **Review still owed.** The 74 synopses were drafted in parallel and checked automatically for structure (sections present, 15 weeks, marks to 100, CLO weights to 100, credits, hours and semester matching this plan). Each should be read by the teacher who will run the course before it goes to committee, in particular the textbook lists and the CLO–PLO mappings.

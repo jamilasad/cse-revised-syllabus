@@ -86,7 +86,7 @@ In the revised plan, Numerical Methods moves to semester 4 and Artificial Intell
 6. **Z-transform** — named in the course title but absent from the current content: definition, region of convergence, properties, inverse by partial fractions, and solving difference equations (digital filters, recurrence relations).
 7. Laplace transform for circuits and control (transfer functions, solving initial-value problems).
 
-**(c) Topics that can be shortened:** set theory, De Morgan's theorem, functions and relations (already in CSE-1223 Discrete Mathematics in semester 2); bilinear and inversion mappings; complex integration, Cauchy's integral formula and the residue theorem (keep statement and one application, e.g. evaluating a real integral or the inverse Z-transform); the separate MATLAB week.
+**(c) Topics that can be shortened:** set theory, De Morgan's theorem, functions and relations (already in CSE-1223 Discrete Mathematics in semester 3); bilinear and inversion mappings; complex integration, Cauchy's integral formula and the residue theorem (keep statement and one application, e.g. evaluating a real integral or the inverse Z-transform); the separate MATLAB week.
 
 **(d) Suggested delivery:** NumPy/SciPy demonstrations on Colab — the FFT of a recorded voice clip, filtering hum out of an audio signal, the 2-D FFT of an image, aliasing when a signal is under-sampled. Weekly computing examples come from audio, images and communication links. The joint coordinator should include the Data Communication teacher (semester 5), who uses this material first.
 

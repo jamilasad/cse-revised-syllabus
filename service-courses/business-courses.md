@@ -1,14 +1,16 @@
 # Business Courses — Recommendations to the Offering Departments
 
-Courses: ACC-2401 Financial and Managerial Accounting (semester 6, 2 cr), ECON-3501 Principles of Economics (semester 8, 2 cr), MGT-3601 Industrial Management (semester 8, 2 cr).
+Courses: ACC-2401 Financial and Managerial Accounting (semester 2, moved from 6; 2 cr), ECON-3501 Principles of Economics (semester 8, 2 cr), MGT-3601 Industrial Management (semester 8, 2 cr).
 
 **Status:** these are recommendations from the CSE department to the departments that teach these courses. Their synopses are not rewritten here (rule 4 of `00-revised-plan.md`). Codes, titles, credits and the theory assessment pattern stay as they are. The aim is that CSE graduates, many of whom will work for or found software firms, freelance for overseas clients, or manage IT projects, can read a firm's finances, cost and price software work, and understand the market they work in.
 
-**Note on semesters:** the existing synopsis headers place ACC-2401 in semester 4 and ECON-3501 and MGT-3601 in semester 6, while the plan's tables show ACC-2401 and MGT-3601 in semester 6 and ECON-3501 moving from 7 to 8. The semester column of the programme structure should be checked against the synopsis headers.
+**Note on semesters:** the existing synopsis headers place ACC-2401 in semester 4 and ECON-3501 and MGT-3601 in semester 6, which disagrees with the semester plan of the same document. This note follows the revised plan: ACC-2401 in semester 2 (moved from 6), ECON-3501 in semester 8 (moved from 7) and MGT-3601 in semester 8.
 
 ---
 
-## ACC-2401 Financial and Managerial Accounting (semester 6)
+## ACC-2401 Financial and Managerial Accounting (semester 2, moved from 6)
+
+**Teaching first-year students:** the course now comes before any project course, so software examples must be self-explanatory: a freelancer's invoice, a small app studio's monthly costs, a mobile-app subscription. Use the students' own context (a hostel canteen, a tuition business, a freelancing account) before IT-firm cases. Topics 3–5 and 7 are introduced at a simple level here; the business plan in MGT-3601 (semester 8) returns to them with the students' final-year project.
 
 **What is sound now:** accounting concepts, the accounting equation, recording transactions, the accounting cycle, financial statements, cost concepts and behaviour, relevant costing (make or buy, special orders), CVP analysis, budgeting and capital budgeting.
 

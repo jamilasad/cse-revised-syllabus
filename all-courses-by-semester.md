@@ -558,104 +558,6 @@ AI level 0 for the supervised tests, viva and the unit-test writing exercises; l
 - Lafore, R., Object-Oriented Programming in C++, 4th ed., Sams, 2002 (kept from the current list).
 - Online: cppreference.com, the C++ Core Guidelines, doctest and Catch2 documentation.
 
-## CSE-1223 — Discrete Mathematics
-
-| Semester | ISCED | Credit Hours | Contact Hours/Week | Type | Prerequisite | Co-requisite |
-|---|---|---|---|---|---|---|
-| 2 | 0613 | 3 | 3 | Core, Engineering | None | None |
-
-### What changes
-- Kept: sets, logic, functions and relations, number theory, proofs and induction, counting, graphs and trees, recurrences.
-- Stays in semester 2. The course is rewritten for first-year students: more worked examples, small steps, and every topic tied to a computing use (logic to conditions and circuits, sets to databases, induction to recursion, counting to complexity and passwords, modular arithmetic to hashing and RSA, graphs to networks).
-- Added: discrete probability basics (events, conditional probability, Bayes, expectation), RSA idea, Boolean algebra link to digital logic, recurrences solved by iteration and characteristic roots, and proof-writing practice with a short checklist.
-- Reduced: planar graphs, graph colouring theory, Euler/Hamilton theory and graph isomorphism to a short coverage; Chinese Remainder Theorem to a statement and one use; large formal set-algebra drills. Reason: lower use in the programme.
-- Big-O moves to Data Structures and Algorithms (a short preview stays here).
-
-### a. Course Rationale
-Discrete mathematics is the language of computing: logic for program conditions and circuits, sets and relations for data, induction for recursion, counting for complexity, and graphs for networks and algorithms. First-year students meet these ideas with computing examples so they see why each topic is needed.
-
-### b. Objectives
-1. Use propositional and predicate logic to state and analyse conditions.
-2. Write simple proofs, including induction.
-3. Use sets, functions and relations to model data.
-4. Count and compute basic probabilities.
-5. Use modular arithmetic and graph models in computing contexts.
-
-### c. Course Learning Outcomes (CLOs)
-| # | CLO Description | Weightage (%) |
-|---|---|---|
-| CLO1 | Translate statements to logic and test validity of simple arguments | 20 |
-| CLO2 | Write direct, contrapositive, contradiction and inductive proofs for simple statements | 25 |
-| CLO3 | Model data with sets, functions and relations and check their properties | 15 |
-| CLO4 | Solve counting, discrete probability and recurrence problems | 20 |
-| CLO5 | Apply modular arithmetic and graph or tree models to computing problems | 20 |
-
-### d. Mapping of CLO–PLO–DL–KP–EP–EA
-| CLO | PLO | DL | KP | EP | EA | Teaching–Learning Strategy | Assessment Strategy |
-|---|---|---|---|---|---|---|---|
-| CLO1 | PLO1 | C3 | K2 | – | – | Lecture, small-group problems | Quiz, mid-term |
-| CLO2 | PLO1, PLO2 | C3, C4 | K2 | – | – | Worked proofs, proof clinic | Class test, mid-term, SEE |
-| CLO3 | PLO1 | C3 | K2 | – | – | Lecture, examples | Mid-term, SEE |
-| CLO4 | PLO1, PLO2 | C3, C4 | K2 | – | – | Worked problems | SEE |
-| CLO5 | PLO1, PLO2, PLO5 | C3, C4 | K2, K4 | – | – | Lecture, short Python/C demos | Assignment, SEE |
-
-### e. Course Content
-
-#### Section A (Mid-term, 30 marks): segments 1–3, weeks 1–6
-1. Logic: propositions, connectives, truth tables, equivalence, predicates and quantifiers, Boolean algebra link to digital logic.
-2. Proof methods: direct, contrapositive, contradiction, cases; proof checklist.
-3. Sets, functions and relations: set operations, power set, functions (one-to-one, onto), relations, equivalence relations, orderings; use in databases.
-
-#### Section B (SEE, 50 marks)
-**Group A (20 marks)**
-4. Induction and recursion: mathematical and strong induction, recursive definitions, correctness of simple recursive programs.
-5. Counting: sum and product rules, permutations, combinations, binomial theorem, inclusion-exclusion, pigeonhole.
-
-**Group B (30 marks)**
-6. Discrete probability and recurrences: events, conditional probability, Bayes, expectation; linear recurrences, iteration, characteristic roots, link to recursive algorithms.
-7. Number theory: divisibility, gcd and Euclid, primes, modular arithmetic, modular inverse, the idea of RSA.
-8. Graphs and trees: terminology, representation, paths, connectivity, trees, spanning trees, shortest-path idea.
-
-| Week | Topics | CLO |
-|---|---|---|
-| 1 | Propositional logic, truth tables, equivalences; conditions in programs | CLO1 |
-| 2 | Predicates, quantifiers, translating sentences; Boolean algebra and circuits | CLO1 |
-| 3 | Proof methods: direct, contrapositive, contradiction | CLO2 |
-| 4 | Sets and set operations; Venn diagrams; bit-string sets | CLO3 |
-| 5 | Functions: injective, surjective, composition; hashing as a function | CLO3 |
-| 6 | Relations and their properties; equivalence relations; relations in databases | CLO3 |
-| 7 | Mathematical induction | CLO2 |
-| 8 | Strong induction and recursive definitions; correctness of recursion | CLO2 |
-| 9 | Counting rules, permutations, combinations, pigeonhole, inclusion-exclusion | CLO4 |
-| 10 | Binomial theorem; discrete probability basics, conditional probability | CLO4 |
-| 11 | Expectation; recurrence relations and solving them | CLO4 |
-| 12 | Divisibility, gcd, Euclid's algorithm, primes | CLO5 |
-| 13 | Modular arithmetic, inverses, the idea of RSA | CLO5 |
-| 14 | Graphs: terminology, representation, paths, connectivity | CLO5 |
-| 15 | Trees and spanning trees; review | CLO5 |
-
-### f. Marks Distribution
-| Component | Marks |
-|---|---|
-| Attendance | 10 |
-| Class tests, quizzes, assignments | 10 |
-| Mid-term (Section A) | 30 |
-| Semester-end examination | 50 |
-| **Total** | **100** |
-
-At least 60% of written marks test applying, analysing or proving (write a proof, count a case, model a situation); recall at most 20%. Weekly practice sets are provided; stretch problems are separate and carry no extra marks.
-
-### g. Tools, environment and AI-use level
-No special tools. Optional: a Python notebook for checking truth tables, counting and modular arithmetic, and a proof-assistant demonstration for interested students.
-
-AI level 0 for class tests, mid-term and SEE. AI level 1 (tutor only) for take-home practice sets; proofs submitted for marks are written in class.
-
-### h. Learning Materials
-- Rosen, K. H., Discrete Mathematics and Its Applications, 8th ed., McGraw-Hill, 2019.
-- Epp, S. S., Discrete Mathematics with Applications, 5th ed., Cengage, 2019.
-- Lehman, E., Leighton, F. T. and Meyer, A. R., Mathematics for Computer Science, 2018 (free online, MIT OpenCourseWare).
-- Grimaldi, R. P., Discrete and Combinatorial Mathematics, 5th ed., Pearson, 2003.
-
 ## CSE-1230 — Competitive Programming 1
 
 | Semester | ISCED | Credit Hours | Contact Hours/Week | Type | Prerequisite | Co-requisite |
@@ -1328,7 +1230,7 @@ Digital trainer kits, breadboards, 74LS/74HC ICs, logic probes, 555 timers and 7
 - **Basis:** this synopsis restates the department's own *Revised Syllabus V3.5* for CSE-2340 in the common format. Its weekly flow, six mini projects, 100-minute mid-term practical, group project and evaluation procedure are kept as they are.
 - **Replaced (already decided in V3.5):** the old Java content (inheritance, multithreading, networking, database programming) by modern front-end development: HTML, CSS, Tailwind, JavaScript, DOM, asynchronous APIs, React, routing, ShadCN/ui, Firebase Authentication and Firestore, Git/GitHub and deployment. Front-end work is the most common entry route into the software job market.
 - **Regrouped marks:** V3.5's components are placed in the lab pattern (attendance 10, continuous 40, final 50). The mid-term practical (20), the six mini projects (40 in total) and the group project (30) keep their totals; the per-project split is adjusted by one or two marks so that mini projects 1–3 sit in continuous evaluation and 4–6 in the final component.
-- **Added:** the AI-use level for each component, an AI-use note in each project README, and the link to CSE-4750 Technical Writing and Presentation (same semester), which uses these mini projects as its writing and presenting material.
+- **Added:** the AI-use level for each component, an AI-use note in each project README. Each project has a README and a short demonstration; documentation is taught inside this course, since Technical Writing and Presentation (CSE-4750) is now in semester 6.
 
 ### a. Course Rationale
 
@@ -1386,7 +1288,7 @@ Each class follows V3.5's 50-minute pattern: recall, concept, live build, studen
 
 **Final group project** (teams of three, formed in week 8): at least three routes; authentication with protected routes; one Firestore collection with read/write; one meaningful ShadCN/ui feature; responsive and deployed; README with setup, features and an AI-use note; each member owns one feature end to end on their own branch with a pull request and at least eight meaningful commits.
 
-**Link to CSE-4750:** the README of each mini project and the group project are written to the standard taught in CSE-4750, and one mini project is presented there as a short talk with a demo video.
+**Documentation:** each mini project and the group project has a README (purpose, setup, screenshots, AI-use note), and one mini project is presented as a short talk with a demo video. CSE-4750 Technical Writing and Presentation builds on these in semester 6.
 
 ### f. Marks Distribution
 
@@ -1421,112 +1323,103 @@ VS Code, Node.js and npm, Vite, Tailwind CSS, React, React Router, ShadCN/ui, Fi
 **Official documentation and free online texts**
 MDN Web Docs (primary reference); web.dev Learn CSS and Learn Forms; javascript.info; React documentation (react.dev); Vite, React Router, Tailwind CSS, ShadCN/ui and Firebase documentation; GitHub Docs; Figma or Pixso help.
 
-## CSE-4750 — Technical Writing and Presentation
+## CSE-1223 — Discrete Mathematics
 
 | Semester | ISCED | Credit Hours | Contact Hours/Week | Type | Prerequisite | Co-requisite |
 |---|---|---|---|---|---|---|
-| 3 | 0288 | 1 | 2 (lab) | Core, Engineering | None | None formally; taught beside CSE-2340 (shared material) |
+| 3 (moved from 2) | 0613 | 3 | 3 | Core, Engineering | None | None |
 
 ### What changes
-
-- **Moved** from semester 7 to semester 3, so students write READMEs and reports and present from their first project course instead of one semester before graduation.
-- **Kept:** clarity and style of technical writing (organisation, audience, concise sentences, avoiding ambiguity), reading and searching skills, paraphrasing and plagiarism, structure of reports, oral presentation skills, LaTeX and diagram tools.
-- **Reduced or removed:** writing of theorems and proofs, book reviews and referee reports, and full thesis/paper structure, which suit research students in the final year and are now handled through CSE-4800 supervision. Microsoft Visio and Origin Pro are replaced by free tools. The listed C++ textbooks were an error and are replaced.
-- **Added:** README and project documentation in Markdown, design notes, issue, pull-request and commit writing, professional emails to clients, demo videos, CV/LinkedIn/GitHub profile basics, and responsible use of AI writing tools. These are what employers and remote clients read first.
-- **Linked:** the material written about and presented is each student's own CSE-2340 mini projects.
+- Kept: sets, logic, functions and relations, number theory, proofs and induction, counting, graphs and trees, recurrences.
+- Moved to semester 3 (decided 1 December 2026) to lighten semester 2. It now runs beside Data Structures and Digital Logic Design and before Computer Algorithms (semester 4) and Theory of Computation (semester 6); Competitive Programming 1 (semester 2) teaches the counting and modular arithmetic it needs on its own. The course is rewritten for second-year students: more worked examples, small steps, and every topic tied to a computing use (logic to conditions and circuits, sets to databases, induction to recursion, counting to complexity and passwords, modular arithmetic to hashing and RSA, graphs to networks).
+- Added: discrete probability basics (events, conditional probability, Bayes, expectation), RSA idea, Boolean algebra link to digital logic, recurrences solved by iteration and characteristic roots, and proof-writing practice with a short checklist.
+- Reduced: planar graphs, graph colouring theory, Euler/Hamilton theory and graph isomorphism to a short coverage; Chinese Remainder Theorem to a statement and one use; large formal set-algebra drills. Reason: lower use in the programme.
+- Big-O moves to Data Structures and Algorithms (a short preview stays here).
 
 ### a. Course Rationale
-
-A developer's work is judged through writing long before anyone reads the code: the README, the pull-request description, the bug report, the email to a client, the project report, the five-minute demo. Students who learn this early use it in every later course and in freelance and remote work. This course teaches clear, honest technical communication on material the students are producing at the same time in Software Development 1, and builds a portfolio they keep and extend.
+Discrete mathematics is the language of computing: logic for program conditions and circuits, sets and relations for data, induction for recursion, counting for complexity, and graphs for networks and algorithms. Second-year students meet these ideas, alongside Data Structures, with computing examples so they see why each topic is needed.
 
 ### b. Objectives
-
-1. Teach clear writing for a stated reader and purpose.
-2. Build the ability to document software projects and report technical work with figures and sources.
-3. Develop confident short technical talks and demo videos.
-4. Establish honest practice in citation, plagiarism and AI use.
-5. Start each student's professional profile (CV, LinkedIn, GitHub).
+1. Use propositional and predicate logic to state and analyse conditions.
+2. Write simple proofs, including induction.
+3. Use sets, functions and relations to model data.
+4. Count and compute basic probabilities.
+5. Use modular arithmetic and graph models in computing contexts.
 
 ### c. Course Learning Outcomes (CLOs)
-
 | # | CLO Description | Weightage (%) |
 |---|---|---|
-| CLO1 | Write project documentation (README, design note, issue, pull-request description, email) suited to a stated reader | 30 |
-| CLO2 | Produce a structured technical or lab report with diagrams, figures, tables and correct citations, including one document in LaTeX | 25 |
-| CLO3 | Deliver a timed technical talk with slides and a demo video, and answer questions on it | 25 |
-| CLO4 | Apply citation, paraphrasing and AI-disclosure rules to one's own writing | 10 |
-| CLO5 | Prepare a one-page CV and a GitHub profile that present project evidence accurately | 10 |
+| CLO1 | Translate statements to logic and test validity of simple arguments | 20 |
+| CLO2 | Write direct, contrapositive, contradiction and inductive proofs for simple statements | 25 |
+| CLO3 | Model data with sets, functions and relations and check their properties | 15 |
+| CLO4 | Solve counting, discrete probability and recurrence problems | 20 |
+| CLO5 | Apply modular arithmetic and graph or tree models to computing problems | 20 |
 
 ### d. Mapping of CLO–PLO–DL–KP–EP–EA
-
 | CLO | PLO | DL | KP | EP | EA | Teaching–Learning Strategy | Assessment Strategy |
 |---|---|---|---|---|---|---|---|
-| CLO1 | PLO10 | C3, A3 | – | – | A2 | Model texts, writing workshop, peer review | Weekly tasks, writing test, portfolio |
-| CLO2 | PLO10 | C3 | K6 | – | – | Guided writing, LaTeX lab | Portfolio |
-| CLO3 | PLO10 | A3, P4 | – | – | A2 | Rehearsal with feedback | Final talk, viva |
-| CLO4 | PLO8 | A3 | K7 | – | – | Case discussion | Writing test, portfolio |
-| CLO5 | PLO12 | A3 | – | – | – | Workshop, peer review | Portfolio |
+| CLO1 | PLO1 | C3 | K2 | – | – | Lecture, small-group problems | Quiz, mid-term |
+| CLO2 | PLO1, PLO2 | C3, C4 | K2 | – | – | Worked proofs, proof clinic | Class test, mid-term, SEE |
+| CLO3 | PLO1 | C3 | K2 | – | – | Lecture, examples | Mid-term, SEE |
+| CLO4 | PLO1, PLO2 | C3, C4 | K2 | – | – | Worked problems | SEE |
+| CLO5 | PLO1, PLO2, PLO5 | C3, C4 | K2, K4 | – | – | Lecture, short Python/C demos | Assignment, SEE |
 
 ### e. Course Content
 
-Each student keeps a **portfolio repository** in Markdown on GitHub from week 1.
+#### Section A (Mid-term, 30 marks): segments 1–3, weeks 1–6
+1. Logic: propositions, connectives, truth tables, equivalence, predicates and quantifiers, Boolean algebra link to digital logic.
+2. Proof methods: direct, contrapositive, contradiction, cases; proof checklist.
+3. Sets, functions and relations: set operations, power set, functions (one-to-one, onto), relations, equivalence relations, orderings; use in databases.
 
-| Week | Lab work | Deliverable or check | CLO |
-|---|---|---|---|
-| 1 | Why engineers write; reader and purpose; plain English: short sentences, active voice, removing redundancy and ambiguity | Portfolio repository; rewrite exercise | CLO1 |
-| 2 | Markdown and READMEs: what, why, set-up, usage, screenshots, licence, AI-use note | README for CSE-2340 mini project 1 | CLO1 |
-| 3 | Issues, pull requests and commits: bug reports (steps, expected, actual), PR descriptions, commit messages | Bug report and PR text | CLO1 |
-| 4 | Professional email and chat with teachers, teams and overseas clients: status updates, asking for clarification, declining scope | Two emails | CLO1 |
-| 5 | Diagrams and figures: flowcharts, simple architecture and sequence diagrams (draw.io, Excalidraw, Mermaid); captions and labelling | Diagram for a mini project | CLO2 |
-| 6 | Lab and technical reports: aim, method, results, discussion; tables and graphs from data; reporting results honestly | Short lab report | CLO2 |
-| 7 | **Supervised writing test** (level 0, 90 min): from a given small project and notes, write a README section, a bug report and a client email | Test script | CLO1, CLO4 |
-| 8 | Reading and searching: skimming and scanning, finding sources (official docs, Google Scholar, IEEE Xplore, ACM DL), note taking, summarising | Annotated source list | CLO2 |
-| 9 | Citing, paraphrasing and plagiarism; IEEE style; Zotero; similarity reports | Paraphrase and citation exercise | CLO4 |
-| 10 | Responsible use of AI writing tools: permitted uses, disclosure, checking facts and invented references, privacy; editing an AI draft | Edited draft with disclosure note | CLO4 |
-| 11 | LaTeX on Overleaf: structure, figures, tables, equations, BibTeX | Two-page report in LaTeX | CLO2 |
-| 12 | Design notes: context, options, decision, consequences | Design note for a mini project | CLO1 |
-| 13 | Slides and short talks: structure, one idea per slide, visuals, timing, voice, posture, handling questions; demo videos: script, screen recording with OBS, captions | Draft slides, 2–3 min demo video | CLO3 |
-| 14 | CV for software roles, project bullets with evidence, LinkedIn, GitHub profile README and pinned repositories | CV and profile | CLO5 |
-| 15 | **Final talks** (5 minutes + questions) on a CSE-2340 project, and **individual viva** on the portfolio | Talk and viva | CLO3, CLO5 |
+#### Section B (SEE, 50 marks)
+**Group A (20 marks)**
+4. Induction and recursion: mathematical and strong induction, recursive definitions, correctness of simple recursive programs.
+5. Counting: sum and product rules, permutations, combinations, binomial theorem, inclusion-exclusion, pigeonhole.
 
-Every passing student must be able to write a README that lets a stranger run their project, and give a five-minute talk within time.
+**Group B (30 marks)**
+6. Discrete probability and recurrences: events, conditional probability, Bayes, expectation; linear recurrences, iteration, characteristic roots, link to recursive algorithms.
+7. Number theory: divisibility, gcd and Euclid, primes, modular arithmetic, modular inverse, the idea of RSA.
+8. Graphs and trees: terminology, representation, paths, connectivity, trees, spanning trees, shortest-path idea.
+
+| Week | Topics | CLO |
+|---|---|---|
+| 1 | Propositional logic, truth tables, equivalences; conditions in programs | CLO1 |
+| 2 | Predicates, quantifiers, translating sentences; Boolean algebra and circuits | CLO1 |
+| 3 | Proof methods: direct, contrapositive, contradiction | CLO2 |
+| 4 | Sets and set operations; Venn diagrams; bit-string sets | CLO3 |
+| 5 | Functions: injective, surjective, composition; hashing as a function | CLO3 |
+| 6 | Relations and their properties; equivalence relations; relations in databases | CLO3 |
+| 7 | Mathematical induction | CLO2 |
+| 8 | Strong induction and recursive definitions; correctness of recursion | CLO2 |
+| 9 | Counting rules, permutations, combinations, pigeonhole, inclusion-exclusion | CLO4 |
+| 10 | Binomial theorem; discrete probability basics, conditional probability | CLO4 |
+| 11 | Expectation; recurrence relations and solving them | CLO4 |
+| 12 | Divisibility, gcd, Euclid's algorithm, primes | CLO5 |
+| 13 | Modular arithmetic, inverses, the idea of RSA | CLO5 |
+| 14 | Graphs: terminology, representation, paths, connectivity | CLO5 |
+| 15 | Trees and spanning trees; review | CLO5 |
 
 ### f. Marks Distribution
-
 | Component | Marks |
 |---|---|
 | Attendance | 10 |
-| Continuous evaluation: weekly writing tasks in the portfolio repository | 20 |
-| Continuous evaluation: supervised writing test (week 7) | 15 |
-| Continuous evaluation: peer reviews given | 5 |
-| Final: portfolio (READMEs, report, LaTeX document, design note, CV) | 20 |
-| Final: talk and demo video | 15 |
-| Final: individual viva on the portfolio | 15 |
+| Class tests, quizzes, assignments | 10 |
+| Mid-term (Section A) | 30 |
+| Semester-end examination | 50 |
 | **Total** | **100** |
 
-Higher-order share: about 80 of the 90 non-attendance marks are for producing and revising real documents and talks; recall is not examined.
+At least 60% of written marks test applying, analysing or proving (write a proof, count a case, model a situation); recall at most 20%. Weekly practice sets are provided; stretch problems are separate and carry no extra marks.
 
 ### g. Tools, environment and AI-use level
+No special tools. Optional: a Python notebook for checking truth tables, counting and modular arithmetic, and a proof-assistant demonstration for interested students.
 
-GitHub and Markdown, VS Code, draw.io, Excalidraw, Mermaid, Overleaf (free), Zotero, OBS Studio, Google Slides or LibreOffice Impress, a grammar checker. All free.
-
-| Component | AI-use level |
-|---|---|
-| Weekly writing tasks, portfolio | 1 (AI may give feedback on the student's draft; it may not write the text; any use is disclosed) |
-| Supervised writing test, talk Q&A, viva | 0 |
+AI level 0 for class tests, mid-term and SEE. AI level 1 (tutor only) for take-home practice sets; proofs submitted for marks are written in class.
 
 ### h. Learning Materials
-
-**Text books**
-1. Jared Bhatti, Zachary Sarah Corleissen, Jen Lambourne, David Nunez and Heidi Waterhouse, *Docs for Developers*, Apress, 2021.
-2. Justin Zobel, *Writing for Computer Science*, 3rd ed., Springer, 2014.
-
-**Reference books**
-1. Garr Reynolds, *Presentation Zen*, 3rd ed., New Riders, 2019.
-2. William Strunk Jr. and E. B. White, *The Elements of Style*, 4th ed., Longman, 2000.
-
-**Online**
-Google Technical Writing One and Two (developers.google.com/tech-writing, free); GitHub Docs on Markdown and profile READMEs; Overleaf Learn LaTeX; IEEE Reference Guide; the university's academic integrity and AI-use policy.
+- Rosen, K. H., Discrete Mathematics and Its Applications, 8th ed., McGraw-Hill, 2019.
+- Epp, S. S., Discrete Mathematics with Applications, 5th ed., Cengage, 2019.
+- Lehman, E., Leighton, F. T. and Meyer, A. R., Mathematics for Computer Science, 2018 (free online, MIT OpenCourseWare).
+- Grimaldi, R. P., Discrete and Combinatorial Mathematics, 5th ed., Pearson, 2003.
 
 
 ---
@@ -2746,7 +2639,7 @@ Python 3 with NumPy, SciPy and Matplotlib in Jupyter for demonstrations (student
 - **Kept:** systems concepts, information gathering, feasibility and cost–benefit analysis, DFD and data dictionary, decision tables, input/output design, hardware/software selection, implementation and maintenance. These remain part of an analyst's toolkit and of most client engagements.
 - **Reduced:** DFD to context and level-0 diagrams; structured English, decision trees and form-driven methodology to one lecture; testing (now in CSE-3641/3642). Most teams now model with UML, user stories and prototypes.
 - **Added:** user stories with acceptance criteria and use cases; UML class, sequence, activity and state diagrams; UX research and prototyping in Figma with usability and accessibility checks; architecture basics with C4 diagrams; API-first design with an OpenAPI contract; build-vs-buy including SaaS and open source; design reviews. These are what an outsourcing client or a product team expects before code is written.
-- **Added:** a case-based team design dossier, which teams may carry into the semester-6 team product (CSE-3641/3642/3644).
+- **Added:** a case-based team design dossier, which teams may carry into the two-semester team product (CSE-3642 in semester 6, CSE-3644 in semester 7).
 
 ### a. Course Rationale
 
@@ -2862,7 +2755,7 @@ The C4 model (c4model.com); OpenAPI Specification 3.1; W3C WCAG 2.2 quick refere
 
 ### What changes
 
-- **Moved from semester 6 to semester 5**, so the semester-6 team product (CSE-3644) can include an AI feature and the AI optional courses build on it. Students now arrive with Python and NumPy from CSE-4746 (semester 4) and probability from STAT-2311 (semester 3).
+- **Moved from semester 6 to semester 5**, so the two-semester team product (CSE-3642 in semester 6, CSE-3644 in semester 7) can include an AI feature and the AI optional courses build on it. Students now arrive with Python and NumPy from CSE-4746 (semester 4) and probability from STAT-2311 (semester 3).
 - **Kept, compressed:** intelligent agents, uninformed/informed/local search, adversarial search and constraint satisfaction (from 5 weeks to 4); propositional and first-order logic with forward/backward chaining and resolution (from 2 weeks to 1); probability, Bayes' theorem and Bayesian networks.
 - **Removed:** expert-system shells, certainty factors, Dempster–Shafer theory, means-end analysis and problem reduction (legacy; little used in industry). Fuzzy logic moves to the optional CSE-4871. Classical syntactic/semantic NLP is replaced by the modern treatment below.
 - **Added:** machine learning foundations (regression, classification, trees and ensembles, evaluation, overfitting), neural networks and deep learning basics, sequence models and transformers at concept level, and large language models (how they work, prompting, retrieval-augmented generation, tool use and agents, evaluation, limits). This is the only AI course every student takes, so it must give every graduate a working understanding of the systems employers now build.
@@ -3676,7 +3569,7 @@ Cisco Packet Tracer (free with a Cisco Networking Academy account), GNS3, Wiresh
 - **Reduced:** plan-driven process models to one week (waterfall, V-model, incremental, spiral); requirements engineering to its practice in a backlog, since CSE-3529 now teaches elicitation and modelling; classical cost models (function points, COCOMO II) to one lecture.
 - **Removed:** the legacy metrics block (Zipf's law, Halstead, Henry–Kafura, Card–Glass, fan-in/fan-out formulae, detailed COCOMO, PNR curve), JSP and formal specification. They are rarely used in practice and take time needed for the topics below.
 - **Added:** Agile delivery (Scrum, Kanban); design patterns and refactoring; software architecture and system design (monolith vs microservices, caching, queues, load balancing, scaling, consistency); test strategy and TDD; code review; Git workflows; CI/CD and DevOps; security by design; AI-assisted software engineering and its risks. These are the topics of daily work and of technical interviews.
-- **Linked:** every topic is practised in CSE-3642 on the same team product built in CSE-3644.
+- **Linked:** every topic is practised in CSE-3642 on the team product, which is completed with an AI feature in CSE-3644 in semester 7.
 
 ### a. Course Rationale
 
@@ -3794,87 +3687,93 @@ The Scrum Guide (2020); OWASP Threat Modeling and Secure Coding resources; GitHu
 
 - **Written in full:** the current synopsis has outcomes but no course content and no materials. This version supplies a complete weekly plan.
 - **Kept:** Agile practice, teamwork, GitHub-based collaboration and professional responsibility from the current outcomes.
+- **Now part 1 of a two-semester team product:** teams of 3–4 build one product across semesters 6 and 7. This lab takes it from team formation to a deployed Release 1 (an MVP without the AI feature, or with a stub interface for it) and ends with an AI feature proposal. CSE-3644 Software Development 2 Lab, moved to semester 7, continues the same product with the same team and adds the AI feature. Reason: one semester was too short to build a product, set up the engineering practice and add a measured AI feature; splitting the work gives each part enough time.
 - **Moved out:** ethics reflection (now in CSE-4805) and cost and economic analysis (now in CSE-3529 and the business courses), so that the lab can concentrate on engineering practice.
-- **Added:** backlog and sprints on GitHub Projects, branch protection and pull-request reviews, unit/integration/end-to-end tests, GitHub Actions CI, Docker images and containerised deployment (CD), monitoring and logging, release notes. These are the daily practices of any software team and the skills listed under "Agile delivery, code review, automated testing, CI/CD" and "Containers" for this course in the plan.
-- **Linked:** works on the same team product as CSE-3644. This lab marks process, tests and pipeline; CSE-3644 marks the product.
+- **Added:** architecture and design decision records, repository rules, backlog and sprints on GitHub Projects, branch protection and pull-request reviews, a written test strategy with unit/integration/end-to-end tests, GitHub Actions CI, Docker images and containerised deployment, basic logging and monitoring, release notes. These are the daily practices of any software team and the skills listed under "Agile delivery, code review, automated testing, CI/CD" and "Containers" for this course in the plan.
 
 ### a. Course Rationale
 
-A team that cannot plan its work, review its code, test automatically and deploy safely will not deliver, however good its programmers. This lab turns the principles of CSE-3641 into habits, using the team's own CSE-3644 product so that every practice has a real purpose. By the end, each student has worked in sprints, reviewed and been reviewed, written tests at three levels and kept a pipeline green from commit to cloud.
+A team that cannot plan its work, review its code, test automatically and deploy safely will not deliver, however good its programmers. This lab turns the principles of CSE-3641 into habits by having each team build the first release of a real product. Every practice has a purpose: the backlog decides what is built, the tests and pipeline keep it working, and the release is used by people. By the end, each student has worked in sprints, reviewed and been reviewed, written tests at three levels, kept a pipeline green from commit to a running container, and helped write a proposal for the AI feature the team will build in semester 7.
 
 ### b. Objectives
 
-1. Give practice in running an Agile process with visible evidence.
-2. Build habits of branching, pull requests and constructive code review.
+1. Give practice in running an Agile process with visible evidence, from team formation to a release.
+2. Build habits of recording design decisions, branching, pull requests and constructive code review.
 3. Develop the ability to write and maintain automated tests at several levels.
-4. Teach students to build and operate a CI/CD pipeline with containers, quality gates and monitoring.
+4. Teach students to build and operate a CI/CD pipeline with containers, quality gates and basic monitoring.
+5. Prepare a well-reasoned proposal for an AI feature that the team will build in CSE-3644.
 
 ### c. Course Learning Outcomes (CLOs)
 
 | # | CLO Description | Weightage (%) |
 |---|---|---|
-| CLO1 | Run a Scrum or Kanban process on GitHub Projects (or Jira) with a refined backlog, sprint plans, reviews and retrospectives | 20 |
-| CLO2 | Use a branching workflow with protected branches and give and act on pull-request reviews | 15 |
-| CLO3 | Write automated unit, integration and end-to-end tests for the team product and keep them reliable | 30 |
-| CLO4 | Build a CI/CD pipeline with GitHub Actions that tests, scans, builds a Docker image and deploys it, with logging and monitoring in place | 25 |
-| CLO5 | Explain one's own contributions and the team's process decisions in a viva | 10 |
+| CLO1 | Run a Scrum or Kanban process on GitHub Projects (or Jira) with a refined backlog, sprint plans, reviews, retrospectives and release notes | 15 |
+| CLO2 | Design and document the product's architecture with decision records, and work through protected branches and reviewed pull requests | 20 |
+| CLO3 | Write automated unit, integration and end-to-end tests for the team product according to a written test strategy, and keep them reliable | 25 |
+| CLO4 | Build a CI/CD pipeline with GitHub Actions that tests, scans, builds a Docker image and deploys Release 1 as a container, with logging and monitoring in place | 30 |
+| CLO5 | Propose an AI feature for the product, stating the user problem, available data, approach, evaluation plan, and cost and safety risks | 10 |
 
 ### d. Mapping of CLO–PLO–DL–KP–EP–EA
 
 | CLO | PLO | DL | KP | EP | EA | Teaching–Learning Strategy | Assessment Strategy |
 |---|---|---|---|---|---|---|---|
-| CLO1 | PLO11 | A4, C3 | K6 | P6 | A2 | Coached sprint ceremonies | Sprint checks, process portfolio |
-| CLO2 | PLO9 | A3, P4 | – | – | A2 | Review checklist, paired review | PR history, sprint checks |
-| CLO3 | PLO5 | C3, P5 | K6 | P1 | A1 | Demonstration, guided practice | Practical test, pipeline evaluation |
-| CLO4 | PLO5 | C5, P5 | K6 | P2 | A1, A4 | Guided pipeline build | Practical test, pipeline evaluation |
-| CLO5 | PLO10 | A3 | – | – | – | Viva | Individual viva |
+| CLO1 | PLO11 | A4, C3 | K6 | P6 | A2 | Coached sprint ceremonies | Sprint checks, process portfolio, viva |
+| CLO2 | PLO3, PLO9 | C5, A3, P4 | K5 | P1 | A2 | Design review, review checklist, paired review | M0 gate, PR history, viva |
+| CLO3 | PLO5 | C3, P5 | K6 | P1 | A1 | Demonstration, guided practice | Practical test, final evaluation |
+| CLO4 | PLO5 | C5, P5 | K6 | P2 | A1, A4 | Guided pipeline build | Practical test, final evaluation, viva |
+| CLO5 | PLO3, PLO6 | C5 | K5, K7 | P1, P4 | A3 | Proposal workshop, teacher feedback on draft | AI feature proposal |
 
 ### e. Course Content
 
-The product is built in three sprints shared with CSE-3644 (weeks 3–6, 7–10, 11–14). Each 2-hour session has a 30-minute demonstration and 90 minutes of team work on the product.
+**Teams and time.** Teams of 3–4, kept for semester 7 (CSE-3644). Teams choose a full-stack web product (React + Node/TypeScript + PostgreSQL, as in CSE-3532) or a cross-platform mobile app (Flutter or React Native with Expo, backed by a containerised API or by Supabase). The product may come from the team's CSE-3529 design dossier. Scheduled time is 2 hours a week: a 30-minute demonstration and 90 minutes of coached team work. Each student is expected to spend about **4 further hours a week** on the product outside class (about 60 hours in the semester, logged against issues), and each team holds two short stand-ups a week (in person or in a channel). The product is built in three sprints (weeks 3–6, 7–10, 11–14).
 
 | Week | Lab work | Deliverable or check | CLO |
 |---|---|---|---|
-| 1 | Team set-up: repository, GitHub Projects board, roles, working agreement, definition of done; backlog imported from the CSE-3529 dossier or written new | Board with initial backlog | CLO1 |
-| 2 | GitHub flow, branch protection, PR template, review checklist, conventional commits; linter, formatter and pre-commit hooks | Protected main branch; first reviewed PR | CLO2 |
-| 3 | Sprint 1 planning with story points and planning poker; first GitHub Actions workflow (install, lint, build) | Sprint 1 plan; green CI | CLO1, CLO4 |
-| 4 | Unit tests (Vitest/Jest or pytest), test doubles, coverage report in CI | Unit tests on core logic | CLO3 |
-| 5 | Integration tests for the API against a test database (Docker service in CI or Testcontainers) | Integration tests in CI | CLO3, CLO4 |
-| 6 | Sprint 1 review and retrospective | **Sprint check 1** | CLO1 |
-| 7 | Sprint 2 planning; Dockerfile review, image build in CI, push to GitHub Container Registry, image tags | Image built on every merge | CLO4 |
-| 8 | **Supervised practical test** (individual, level 0, 90 min): write unit tests for a given module and repair a broken workflow file | Test script | CLO3, CLO4 |
-| 9 | Continuous deployment of the container to a staging environment on merge (for example Render, Koyeb, Fly.io or Google Cloud Run free tier); secrets and environments | Staging URL updated by the pipeline | CLO4 |
-| 10 | End-to-end tests with Playwright against staging; handling flaky tests. Sprint 2 review and retrospective | **Sprint check 2** | CLO1, CLO3 |
-| 11 | Quality gates: static analysis (ESLint or Ruff, SonarCloud free tier), CodeQL, Dependabot, secret scanning; required checks before merge | Gate blocks a failing PR | CLO4 |
-| 12 | Observability: structured logs, health endpoint, uptime monitor, error tracking (Sentry free tier) | Monitoring screenshot and alert test | CLO4 |
-| 13 | Releases: semantic versioning, changelog, release notes, tagged release to production, rollback drill | Release v1.0 with notes | CLO2, CLO4 |
-| 14 | Sprint 3 review and retrospective; process portfolio (board history, burndown or cumulative-flow chart, PR and review statistics, retrospective actions) | **Sprint check 3**; portfolio | CLO1 |
-| 15 | Final evaluation: pipeline demonstration from commit to production; **individual viva** | Final evaluation and viva | CLO3, CLO4, CLO5 |
+| 1 | Team formation and working agreement; product choice (web or mobile; from the CSE-3529 dossier or new), users and MVP scope; GitHub Projects board, roles, definition of done; initial backlog with acceptance criteria | Product brief; board with initial backlog | CLO1 |
+| 2 | Architecture: C4 context and container diagrams, data model, API contract (OpenAPI); first architecture decision records (stack, hosting, authentication). Repository rules: README, CONTRIBUTING, CODEOWNERS, GitHub flow, branch protection, PR template, review checklist, conventional commits, linter, formatter and pre-commit hooks | **M0: design and repository gate** (ADRs approved, protected main branch, first reviewed PR) | CLO2 |
+| 3 | Sprint 1 planning with story points; walking skeleton (one core flow end to end); written test strategy (what is tested at unit, integration and E2E level, coverage target); first GitHub Actions workflow (install, lint, build, test) | Sprint 1 plan; test strategy; green CI | CLO1, CLO3, CLO4 |
+| 4 | Unit tests (Vitest/Jest, pytest or Flutter test), test doubles, coverage report in CI | Unit tests on core logic | CLO3 |
+| 5 | Dockerfile and Docker Compose for local development with PostgreSQL; integration tests for the API against a test database (service container in CI or Testcontainers) | Integration tests in CI | CLO3, CLO4 |
+| 6 | Sprint 1 review and retrospective | **Sprint check 1**: skeleton running in a container | CLO1 |
+| 7 | Sprint 2 planning; image build in CI, push to GitHub Container Registry, image tags; containerised deployment to a staging environment on merge (for example Render, Koyeb, Fly.io or Google Cloud Run free tier); secrets and environments. Mobile teams also build an APK artefact in CI | Staging URL updated by the pipeline | CLO4 |
+| 8 | **Supervised practical test** (individual, level 0, 90 min): write unit tests for a given module and repair a broken workflow file or Dockerfile | Test script | CLO3, CLO4 |
+| 9 | End-to-end tests with Playwright (web) or Flutter integration tests or Maestro (mobile) against staging; handling flaky tests. Where the AI feature is already sketched: a stub interface for it (endpoint or service interface returning fixed responses, behind a feature flag, with a contract test) | E2E tests in CI; stub interface if used | CLO3, CLO2 |
+| 10 | Sprint 2 review and retrospective | **Sprint check 2**: MVP core flows on staging, three test levels in CI | CLO1, CLO3 |
+| 11 | Sprint 3 planning. Quality gates: static analysis (ESLint or Ruff, SonarCloud free tier), CodeQL, Dependabot, secret scanning; required checks before merge. AI feature proposal set (template in g) | Gate blocks a failing PR | CLO4, CLO5 |
+| 12 | Basic observability: structured logs with request IDs, health endpoint, uptime monitor, error tracking (Sentry free tier). AI feature proposal draft reviewed by the teacher | Monitoring screenshot and alert test; proposal draft | CLO4, CLO5 |
+| 13 | Release 1: semantic versioning, changelog, release notes, tagged containerised release to production, rollback drill | **Release 1** deployed with notes | CLO1, CLO4 |
+| 14 | Sprint 3 review and retrospective; process portfolio (board history, burndown or cumulative-flow chart, PR and review statistics, ADR log, retrospective actions) | **Sprint check 3**; portfolio; **AI feature proposal** submitted | CLO1, CLO2, CLO5 |
+| 15 | Final evaluation: Release 1 demonstration from commit to production; **individual viva**; hand-over of the repository, Release 1 and the proposal to semester 7 | Final evaluation and viva | CLO2, CLO3, CLO4 |
 
-**Minimum for a pass:** each student has merged reviewed PRs, reviewed others' PRs, and written tests that run in CI. Stretch work: contract tests, load test in the pipeline, preview deployments per PR, infrastructure as code with Terraform.
+**AI feature proposal (3–4 pages, handed to CSE-3644).** User problem and who has it; data the product has or can collect, and its privacy limits; proposed approach (prompting with structured output, retrieval over the product's data, tool use, or a classical ML model) and a non-AI baseline; evaluation plan with 15–20 example cases and their expected outputs; estimated cost per request and per month; safety risks (wrong output, prompt injection, personal data) and first controls. The feature is built in semester 7, not here.
+
+**Minimum for a pass:** each student has merged reviewed PRs, reviewed others' PRs, written tests that run in CI, and contributed to a Release 1 that deploys through the pipeline. Stretch work: contract tests, a load test in the pipeline, preview deployments per PR, infrastructure as code with Terraform.
 
 ### f. Marks Distribution
 
 | Component | Marks |
 |---|---|
 | Attendance | 10 |
-| Continuous evaluation: weekly process evidence (board, PRs, reviews, ceremony notes) | 15 |
-| Continuous evaluation: supervised practical test (week 8) | 15 |
+| Continuous evaluation: weekly process evidence (board, PRs, reviews, ceremony notes, logged hours) | 10 |
+| Continuous evaluation: M0 design and repository gate (week 2) | 5 |
 | Continuous evaluation: sprint checks 1–3 | 10 |
-| Final: pipeline and test suite (three test levels, CI, CD, quality gates, monitoring) | 20 |
-| Final: process portfolio and release notes | 10 |
+| Continuous evaluation: supervised practical test (week 8) | 15 |
+| Final: Release 1, test suite and pipeline (three test levels, CI, containerised deployment, quality gates, monitoring) | 20 |
+| Final: process portfolio, ADRs and release notes | 5 |
+| Final: AI feature proposal | 5 |
 | Final: individual viva | 20 |
 | **Total** | **100** |
 
-Higher-order share: about 80 of the 90 non-attendance marks. Individual contribution is read from commits, PRs and reviews; a student with no reviewed contribution in a sprint loses that sprint's marks.
+Higher-order share: about 80 of the 90 non-attendance marks. Individual contribution is read from commits, PRs and reviews; a student with no reviewed contribution in a sprint loses that sprint's marks, and a student who cannot explain their own work in the viva receives no marks for the final product components.
 
 ### g. Tools, environment and AI-use level
 
-GitHub (free student plan: Projects, Actions, Container Registry, CodeQL), Docker, Vitest/Jest or pytest, Playwright, SonarCloud free tier, Sentry free tier, a free container host. Jira free plan may replace GitHub Projects. Ordinary lab PCs; cloud use stays within free tiers.
+GitHub (free student plan: Projects, Actions, Container Registry, CodeQL), Docker and Docker Compose, Vitest/Jest, pytest or Flutter test, Playwright or Maestro, SonarCloud free tier, Sentry free tier, a free container host. Jira free plan may replace GitHub Projects. Ordinary lab PCs; cloud use stays within free tiers, and no student needs a payment card.
 
 | Component | AI-use level |
 |---|---|
-| Weekly team work, tests, pipeline | 2 (AI-assisted commits marked in the PR description; reviewers check them like any other code) |
+| Weekly team work, tests, pipeline, release | 2 (AI-assisted commits marked in the PR description; reviewers check them like any other code) |
+| AI feature proposal | 2 (AI use disclosed in the proposal) |
 | Supervised practical test, viva | 0 |
 
 ### h. Learning Materials
@@ -3888,115 +3787,7 @@ GitHub (free student plan: Projects, Actions, Container Registry, CodeQL), Docke
 2. Gene Kim, Jez Humble, Patrick Debois, John Willis and Nicole Forsgren, *The DevOps Handbook*, 2nd ed., IT Revolution, 2021.
 
 **Official documentation**
-GitHub Docs (Projects, Actions, branch protection, Packages); Docker documentation; Playwright, Vitest, Jest and pytest documentation; SonarCloud and Sentry documentation; The Scrum Guide (2020).
-
-## CSE-3644 — Software Development 2 Lab
-
-| Semester | ISCED | Credit Hours | Contact Hours/Week | Type | Prerequisite | Co-requisite |
-|---|---|---|---|---|---|---|
-| 6 | 0613 | 1 | 2 | Core, Engineering (lab) | CSE-3532 (Tools and Technologies for Internet Programming) | CSE-3642 (Software Engineering Lab) |
-
-### What changes
-
-- **Kept:** a team-built, database-backed application that solves a real problem; requirements, prototyping, implementation, testing, and the ethical and sustainability sections of the final report.
-- **Reduced:** the requirements, elicitation and low-fidelity prototyping weeks (currently six or more) to two design weeks, because CSE-3529 now teaches them and its dossier can be carried in.
-- **Added:** a choice of full-stack web application or cross-platform mobile app (Flutter or React Native); at least one AI feature built on an LLM API with a simple evaluation and cost and safety notes; cloud deployment of the product; defined milestones and out-of-class team hours; individual contribution judged by commits, reviews, a supervised practical test and a viva.
-- **Linked:** the same product is the subject of CSE-3642, which marks process, tests and pipeline. This course marks the product.
-
-### a. Course Rationale
-
-Employers hire graduates who have shipped something real with others. This course gives each student one semester of building a product in a small team, from an approved design through three sprints to a deployed release used by real people. Because Artificial Intelligence is now taught in semester 5, every product also contains an AI feature, built and evaluated as an engineer would: with a test set, a cost estimate and a list of safety risks. Mobile is allowed so that students who aim for app development can build their portfolio piece here.
-
-### b. Objectives
-
-1. Give experience of turning user needs into a working, deployed product as a team.
-2. Develop the ability to integrate an LLM-based feature responsibly and measure whether it works.
-3. Build habits of validating with users and documenting for others.
-4. Make each student's individual contribution visible and defensible.
-
-### c. Course Learning Outcomes (CLOs)
-
-| # | CLO Description | Weightage (%) |
-|---|---|---|
-| CLO1 | Design a product from user needs: clickable prototype, architecture, data model, API contract and AI-feature plan | 15 |
-| CLO2 | Implement and deploy a full-stack web application or cross-platform mobile app as a team member, owning features end to end | 35 |
-| CLO3 | Integrate an LLM-based feature and evaluate its quality, latency, cost and safety against a test set | 20 |
-| CLO4 | Validate the product with real users and document it for users and developers | 15 |
-| CLO5 | Demonstrate and explain one's own contribution to the code and design | 15 |
-
-### d. Mapping of CLO–PLO–DL–KP–EP–EA
-
-| CLO | PLO | DL | KP | EP | EA | Teaching–Learning Strategy | Assessment Strategy |
-|---|---|---|---|---|---|---|---|
-| CLO1 | PLO3 | C6 | K5 | P1, P6 | A3 | Design studio, design review gate | Milestone M0 |
-| CLO2 | PLO3, PLO9 | C6, P5 | K6 | P1, P7 | A1, A2 | Sprints with coaching | Milestones M1–M3, product evaluation |
-| CLO3 | PLO5, PLO6 | C5 | K6, K7 | P2, P4 | A4 | Demonstration, evaluation clinic | AI evaluation report |
-| CLO4 | PLO10 | C5, A3 | – | P6 | A2 | Usability test session | User-test notes, documentation |
-| CLO5 | PLO9 | A3 | – | – | – | Practical test, viva | Practical test, viva |
-
-### e. Course Content
-
-**Teams and time.** Teams of 3–4. Scheduled time is 2 hours a week, used for coaching, reviews and demos. Each student is expected to spend about **4 further hours a week** on the product outside class (about 60 hours in the semester, logged against issues), and each team holds two short stand-ups a week (in person or in a channel). Teams choose a web stack (React + Node/TypeScript + PostgreSQL, as in CSE-3532) or a mobile stack (Flutter or React Native with Expo, backed by the same kind of API or by Supabase/Firebase).
-
-| Week | Lab work | Deliverable or check | CLO |
-|---|---|---|---|
-| 1 | Kick-off: problem and users (from the CSE-3529 dossier or new), MVP scope, stack choice, AI-feature idea, team charter | Product brief | CLO1 |
-| 2 | Design only: Figma prototype, C4 container diagram, data model, OpenAPI contract; AI-feature plan (task, model/API, prompt, 20–30 evaluation cases, cost estimate, risks) | **M0: design review gate** (no product code merged before approval) | CLO1 |
-| 3 | Sprint 1: walking skeleton (auth, one core flow, database), deployed or installable | Skeleton running | CLO2 |
-| 4 | Sprint 1: core features | Sprint progress review | CLO2 |
-| 5 | Calling an LLM API from the back end (never from the client): keys as secrets, prompt templates, structured output, timeouts and retries | LLM call working behind an endpoint | CLO2, CLO3 |
-| 6 | Sprint 1 demo | **M1: walking skeleton deployed** | CLO2 |
-| 7 | Sprint 2: AI feature, one of: retrieval over documents (embeddings with pgvector or a hosted vector store), an assistant, or classification/extraction | AI feature in staging | CLO3 |
-| 8 | **Supervised practical test** (individual, level 0, 90 min): make a specified small change to the team's own codebase and explain it | Test result | CLO5 |
-| 9 | AI evaluation: run the test set, measure quality (accuracy or rubric score), latency and cost per request; safety checks (prompt injection, harmful or wrong output, personal data) | Evaluation report v1 | CLO3 |
-| 10 | Sprint 2 demo | **M2: feature-complete beta with AI evaluation** | CLO2, CLO3 |
-| 11 | Usability test with at least five real users; triage findings | User-test notes | CLO4 |
-| 12 | Fixes from user testing; accessibility, performance and security hardening | Issues closed | CLO2, CLO4 |
-| 13 | Production release: web on a cloud host, or mobile release build (APK or internal test track); README, user guide, architecture note, AI feature card (purpose, data, evaluation, cost, limits) | Release candidate | CLO2, CLO4 |
-| 14 | Sprint 3 demo; 3-minute demo video | **M3: released product and documentation** | CLO2, CLO4 |
-| 15 | Final showcase and **individual viva** | Final evaluation | CLO2, CLO5 |
-
-**Minimum for a pass:** the product is deployed or installable, its core flow works, the AI feature runs on the evaluation set, and each student owns at least one feature through merged, reviewed PRs.
-
-### f. Marks Distribution
-
-| Component | Marks |
-|---|---|
-| Attendance | 10 |
-| Continuous evaluation: M0 design review | 5 |
-| Continuous evaluation: M1 and M2 milestones (5 + 5) | 10 |
-| Continuous evaluation: weekly progress (issues, logged hours, commits) | 10 |
-| Continuous evaluation: supervised practical test (week 8) | 15 |
-| Final: product quality (working features, deployment, UX, code quality) | 15 |
-| Final: AI feature with evaluation, cost and safety notes | 10 |
-| Final: user testing, documentation and demo video | 5 |
-| Final: individual viva | 20 |
-| **Total** | **100** |
-
-Higher-order share: about 85 of the 90 non-attendance marks. Individual marks may be moderated by commit and review evidence and peer assessment; a student who cannot explain their own code in the viva receives no product marks.
-
-### g. Tools, environment and AI-use level
-
-Web: React, Node.js/TypeScript, PostgreSQL (pgvector), Docker. Mobile: Flutter or React Native with Expo, Android emulator or students' own phones. LLM access: a provider's free tier, or an open-weight model run locally with Ollama; each team has a spending cap and never commits keys. Hosting on free tiers as in CSE-3532. Figma for design. The department should budget a small amount of API credit per team for teams whose free tier runs out.
-
-| Component | AI-use level |
-|---|---|
-| Product development | 2 (pair programmer, disclosed in PRs) |
-| AI feature and its evaluation | 3 (AI is the material) |
-| Supervised practical test, viva | 0 |
-
-### h. Learning Materials
-
-**Text books**
-1. Chip Huyen, *AI Engineering: Building Applications with Foundation Models*, O'Reilly, 2025.
-2. Jeff Gothelf and Josh Seiden, *Lean UX*, 3rd ed., O'Reilly, 2021.
-
-**Reference books**
-1. Steve Krug, *Don't Make Me Think, Revisited*, 3rd ed., New Riders, 2014.
-2. Titus Winters, Tom Manshreck and Hyrum Wright, *Software Engineering at Google*, O'Reilly, 2020.
-
-**Official documentation**
-React, Node.js, PostgreSQL and pgvector documentation; Flutter documentation; React Native and Expo documentation; the chosen LLM provider's API documentation; Ollama documentation; OWASP Top 10 for LLM Applications.
+GitHub Docs (Projects, Actions, branch protection, Packages); Docker documentation; Playwright, Vitest, Jest, pytest and Flutter testing documentation; SonarCloud and Sentry documentation; The Scrum Guide (2020); C4 model documentation (c4model.com).
 
 ## CSE-2427 — Theory of Computation
 
@@ -4006,7 +3797,7 @@ React, Node.js, PostgreSQL and pgvector documentation; Flutter documentation; Re
 
 ### What changes
 - Kept: finite automata and regular expressions, context-free grammars and pushdown automata, Turing machines, decidability and the halting problem, complexity classes.
-- Moved to semester 6, directly before Compiler in semester 7. Students arrive with Discrete Mathematics (S2), Algorithms (S4) and a first view of NP-completeness.
+- Moved to semester 6, directly before Compiler in semester 7. Students arrive with Discrete Mathematics (S3), Algorithms (S4) and a first view of NP-completeness.
 - Added: practical regular expressions (grep, Python re), a simulator (JFLAP) for every automaton and grammar exercise, and the link of each model to software: lexers, parsers, protocols, regex engines.
 - Added: reductions as a method (proving undecidability and NP-hardness), SAT as the first NP-complete problem, and coping with hard problems pointing back to Algorithms.
 - Reduced: pumping-lemma proof detail, formal Turing machine construction by hand, Hilbert's problems history, and long Chomsky-normal-form conversions. Reason: little use compared with time.
@@ -4093,6 +3884,122 @@ AI level 1 (tutor only) for assignments, because the student must submit their o
 - Rodger, S. H. and Finley, T. W., JFLAP: An Interactive Formal Languages and Automata Package, Jones and Bartlett, 2006.
 - Kozen, D. C., Automata and Computability, Springer, 1997.
 - Online: JFLAP website, Python re documentation.
+
+## CSE-4750 — Technical Writing and Presentation
+
+| Semester | ISCED | Credit Hours | Contact Hours/Week | Type | Prerequisite | Co-requisite |
+|---|---|---|---|---|---|---|
+| 6 (moved from 7 in the current syllabus) | 0288 | 1 | 2 (lab) | Core, Engineering | None | None formally; the final paper or proposal feeds CSE-4800 Project/Thesis (semester 7) |
+
+### What changes
+
+- **Moved** from semester 7 to semester 6. An earlier draft of this revision placed the course in semester 3 beside Software Development 1; the department (1 December 2026) moved it to semester 6 so that it prepares students for research paper writing immediately before CSE-4800 Project/Thesis, while they still have semester 3–6 project work to document. The link to CSE-2340 is removed.
+- **Kept:** clarity and style of technical writing, reading and searching the literature, paraphrasing and plagiarism, structure of reports and papers, LaTeX, oral presentation skills.
+- **Reduced:** professional documentation (README, design note, API docs, issue and pull-request writing, email) now takes three weeks and is practised on the students' own semester 3–6 projects rather than taught as new material. Writing of theorems and proofs and book reviews are left out; proofs are taught in the mathematics and theory courses.
+- **Added:** research writing as the main thread: finding and reading papers in three passes, synthesis matrix and literature review, research questions and gaps, IMRaD paper structure, honest reporting of results, IEEE referencing with Zotero, the IEEE conference template on Overleaf, similarity checking, disclosed use of AI writing tools, peer review and response to reviewers, conference-style talk and poster. Reason: CSE-4800 requires a literature review, a proposal and a paper-style report, and students currently meet these for the first time in the thesis itself.
+- **Final deliverable:** a short review paper or a draft thesis/project proposal in IEEE LaTeX format, presented as a conference-style talk; it becomes the starting point of the student's CSE-4800 proposal.
+- Microsoft Visio and Origin Pro are replaced by free tools; the C++ textbooks listed in the current syllabus were an error and are replaced.
+
+### a. Course Rationale
+
+In semester 7 every student begins a project or thesis that must start from the literature and end in a paper-style report, and many will later write papers, theses or technical documents at work. These are learned skills: finding the right papers, reading them efficiently, synthesising rather than summarising, structuring a paper, reporting results honestly, citing correctly and presenting to an audience that asks questions. This course teaches them in the semester before the thesis, on topics the students intend to pursue, and keeps a short block on professional documentation applied to the projects they have already built. By the end each student has a draft paper or proposal, a reference library and a rehearsed talk that carry straight into CSE-4800.
+
+### b. Objectives
+
+1. Consolidate clear technical documentation for a stated reader, using the students' own projects.
+2. Teach students to find, read, evaluate and synthesise research literature in computing.
+3. Teach the structure, style and tools of a research paper (IMRaD, IEEE style, LaTeX, Zotero), with honest reporting of results.
+4. Establish honest practice in citation, similarity checking, AI-tool disclosure and peer review.
+5. Develop conference-style talks, posters and demo videos, and a brief professional profile.
+
+### c. Course Learning Outcomes (CLOs)
+
+| # | CLO Description | Weightage (%) |
+|---|---|---|
+| CLO1 | Write technical documentation (README, design note, API documentation, issue and pull-request text, professional email) for one's own project, suited to a stated reader | 15 |
+| CLO2 | Locate, read and synthesise research papers on a topic into a synthesis matrix and literature review that identifies gaps and states research questions | 25 |
+| CLO3 | Write a review paper or project/thesis proposal in IMRaD structure using the IEEE conference template in LaTeX, with tables and figures, honest reporting and correct IEEE references | 30 |
+| CLO4 | Apply citation, paraphrasing, similarity-checking and AI-disclosure rules to one's own writing, and give and respond to peer review | 10 |
+| CLO5 | Present technical work as a timed conference-style talk with slides, a poster or a demo video, and answer questions on it | 20 |
+
+### d. Mapping of CLO–PLO–DL–KP–EP–EA
+
+| CLO | PLO | DL | KP | EP | EA | Teaching–Learning Strategy | Assessment Strategy |
+|---|---|---|---|---|---|---|---|
+| CLO1 | PLO10 | C3, A3 | K6 | – | A2 | Model texts, writing workshop on own projects | Weekly tasks |
+| CLO2 | PLO2, PLO12 | C4, C5 | K8 | – | – | Guided search, three-pass reading, synthesis matrix workshop | Weekly tasks, supervised writing task, final paper |
+| CLO3 | PLO10, PLO4 | C5, C6 | K8 | – | A2 | Paper anatomy with model papers, LaTeX lab, draft–review–revise cycle | Final paper, supervised writing task |
+| CLO4 | PLO8 | A3 | K7 | – | – | Case discussion, similarity reports, peer-review sessions | Supervised writing task, peer reviews, Q&A |
+| CLO5 | PLO10 | A3, P4 | – | – | A2 | Rehearsal with feedback, mini-conference | Talk, individual Q&A, poster or video |
+
+### e. Course Content
+
+Each student keeps a **portfolio repository** on GitHub (Markdown and the Overleaf project linked or synced) from week 1. In week 4 each student chooses a topic, ideally the area of their intended CSE-4800 project or thesis; students who already know their CSE-4800 supervisor agree the topic with them. The final deliverable is either a **short review paper** (4 pages, IEEE conference format, at least 12 peer-reviewed sources) or a **draft thesis/project proposal** in the same format (problem, related work, research questions or requirements, method, evaluation plan, timeline). A proposal may be written by a prospective CSE-4800 team of up to three, with each student's sections named; every student gives an individual talk segment and answers questions individually.
+
+| Week | Lab work | Deliverable or check | CLO |
+|---|---|---|---|
+| 1 | Why engineers and researchers write; reader and purpose; plain English: short sentences, active voice, removing redundancy and ambiguity; review of a README from the student's own semester 3–5 project | Portfolio repository; rewritten README | CLO1 |
+| 2 | Documentation of the student's team product from Software Engineering Lab (semester 6; finished with its AI feature in Software Development 2 Lab in semester 7): README, design note (context, options, decision, consequences), API documentation (OpenAPI description, examples, error codes) | Design note and API page for own product | CLO1 |
+| 3 | Issues, pull requests and commits; professional email (status update, request, declining scope); brief CV, LinkedIn and GitHub profile README with accurate project evidence | Bug report, PR text, email; one-page CV and profile | CLO1 |
+| 4 | Finding papers: Google Scholar, IEEE Xplore, ACM Digital Library, arXiv; search strings and filters; forward and backward citation search; peer-reviewed versus preprint; judging venues; saving to Zotero | Topic statement; search log; Zotero library of 15+ candidate papers | CLO2 |
+| 5 | Reading a paper in three passes (Keshav); notes on problem, method, data, results, limitations; IEEE reference style and BibTeX export from Zotero | Three-pass notes on two papers; IEEE reference list | CLO2, CLO4 |
+| 6 | Literature review: from summary to synthesis; synthesis matrix (papers × method, data, metrics, results, limitations); finding gaps; writing research questions or project objectives | Synthesis matrix of 8–12 papers; two research questions | CLO2 |
+| 7 | Academic integrity: quoting, paraphrasing, self-plagiarism, similarity checking and reading a similarity report; responsible use of AI writing tools: permitted uses, disclosure statements, checking facts and invented references, publisher policies, privacy of unpublished data | Paraphrase exercise; AI-use disclosure statement for the course paper | CLO4 |
+| 8 | Structure of a research paper (IMRaD): title, abstract, introduction (problem, gap, contributions), related work, method; how a review paper and a proposal differ from a results paper; analysing two model papers | Paper outline; draft introduction and related work | CLO2, CLO3 |
+| 9 | LaTeX on Overleaf with the IEEE conference template (IEEEtran): sections, figures, tables, equations, algorithms, BibTeX citations; common errors | Paper skeleton compiling in IEEEtran with references | CLO3 |
+| 10 | Writing results: tables and figures (matplotlib or pgfplots), captions, units; honest reporting: baselines, variance, negative results, no selective reporting; discussion, limitations, threats to validity, conclusion. For review papers: comparison tables of surveyed methods | Results or comparison section with one table and one figure | CLO3 |
+| 11 | **Supervised writing task** (level 0, 90 min, no internet): from three given paper extracts and a small result table, write a synthesised related-work paragraph with IEEE citations, a results paragraph describing the table accurately, and a 150-word abstract | Task script | CLO2, CLO3, CLO4 |
+| 12 | Peer review: how reviewers read a paper; review form (summary, strengths, weaknesses, questions, recommendation); each student reviews two classmates' full drafts | Full draft with similarity report and AI disclosure; two written reviews | CLO3, CLO4 |
+| 13 | Responding to reviewers (response letter, point by point); revising. Presenting: conference talk structure, slides (one idea per slide, readable figures), academic poster, 2–3 minute demo or summary video (OBS Studio), handling questions | Response letter and revised draft; slides; poster or video | CLO4, CLO5 |
+| 14 | **Mini-conference, session 1:** conference-style talks (5 minutes) with individual questions (3 minutes), chaired by students; feedback form from teacher and audience | Talks and Q&A | CLO5 |
+| 15 | **Mini-conference, session 2**; submission of the final paper or proposal in IEEE LaTeX format | Talks and Q&A; final paper | CLO3, CLO5 |
+
+With lab sections of about 30, each two-hour mini-conference session holds about 15 talks. Every passing student must be able to find and correctly cite peer-reviewed sources on a topic, write a synthesised related-work section and a paper that compiles in the IEEE template, and give a five-minute talk within time. Stretch work for strong students: a full review paper suitable for submission to a student or national conference, with the supervisor's agreement.
+
+**Link to CSE-4800:** the final paper or proposal, the Zotero library and the synthesis matrix are handed to the CSE-4800 supervisor at the start of semester 7 and form the basis of the CSE-4800 literature review and proposal (week 7 of semester 7).
+
+### f. Marks Distribution
+
+| Component | Marks |
+|---|---|
+| Attendance | 10 |
+| Continuous evaluation: weekly tasks in the portfolio repository (documentation set, search log, three-pass notes, synthesis matrix, outline, LaTeX skeleton, results section) | 15 |
+| Continuous evaluation: supervised writing task (week 11, level 0) | 15 |
+| Continuous evaluation: peer reviews given and response letter | 5 |
+| Continuous evaluation: slides and poster or demo video | 5 |
+| Final: review paper or proposal in IEEE LaTeX format | 25 |
+| Final: conference-style talk | 10 |
+| Final: individual questions on the talk and paper | 15 |
+| **Total** | **100** |
+
+The individual question session counts as the individual viva: a student who cannot explain the sources, method or claims in their own paper does not get the paper marks. For a team proposal, the paper mark is given per student on the named sections. Higher-order share: about 80 of the 90 non-attendance marks are for synthesising sources, writing, revising and defending work; recall is not examined.
+
+### g. Tools, environment and AI-use level
+
+Google Scholar, IEEE Xplore and ACM Digital Library (through the university library subscription where available), arXiv, Zotero with the browser connector, Overleaf (free plan) with the IEEE conference template, GitHub and Markdown, draw.io or Excalidraw, matplotlib, OBS Studio, Google Slides or LibreOffice Impress, the similarity checker licensed by the university (for example Turnitin or iThenticate). All other tools are free. Lab PCs with a browser are sufficient.
+
+| Component | AI-use level |
+|---|---|
+| Weekly tasks, paper or proposal, slides and poster | 1 for text: AI may explain concepts and give feedback on the student's own draft; it may not write paragraphs or supply references; every source must be one the student has read; any use is described in the disclosure statement. 2 for LaTeX, plotting and formatting code. |
+| Supervised writing task, talk Q&A | 0 |
+
+### h. Learning Materials
+
+**Text books**
+1. Justin Zobel, *Writing for Computer Science*, 3rd ed., Springer, 2014.
+2. Barbara Gastel and Robert A. Day, *How to Write and Publish a Scientific Paper*, 9th ed., Greenwood, 2022.
+
+**Reference books**
+1. Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams, Joseph Bizup and William T. FitzGerald, *The Craft of Research*, 4th ed., University of Chicago Press, 2016.
+2. Jared Bhatti, Zachary Sarah Corleissen, Jen Lambourne, David Nunez and Heidi Waterhouse, *Docs for Developers*, Apress, 2021.
+3. Garr Reynolds, *Presentation Zen*, 3rd ed., New Riders, 2019.
+
+**Articles and online**
+- S. Keshav, "How to read a paper," *ACM SIGCOMM Computer Communication Review*, vol. 37, no. 3, 2007.
+- IEEE Editorial Style Manual and IEEE Reference Guide (IEEE Author Center); IEEE conference LaTeX template (IEEEtran) and IEEE Author Center guidance on AI-generated text.
+- Overleaf Learn LaTeX documentation; Zotero documentation.
+- Google Technical Writing One and Two (developers.google.com/tech-writing, free).
+- The university's academic integrity and AI-use policy.
 
 
 ---
@@ -4782,11 +4689,125 @@ Bloom distribution of the 90 written marks: remember 5, understand 15, apply 40,
 4. Stephen Boyd and Lieven Vandenberghe, *Convex Optimization*, Cambridge University Press, 2004 (free online).
 5. David J. C. MacKay, *Information Theory, Inference, and Learning Algorithms*, Cambridge University Press, 2003 (free online).
 
+## CSE-3644 — Software Development 2 Lab
+
+| Semester | ISCED | Credit Hours | Contact Hours/Week | Type | Prerequisite | Co-requisite |
+|---|---|---|---|---|---|---|
+| 7 (moved from 6) | 0613 | 1 | 2 | Core, Engineering (lab) | CSE-3642 (Software Engineering Lab); CSE-3636 (Artificial Intelligence Lab) — the current syllabus lists CSE-3532; see What changes | None |
+
+### What changes
+
+- **Moved from semester 6 to semester 7.** Title, code, credit and contact hours are unchanged.
+- **Part 2 of a two-semester team product:** the same teams of 3–4 continue the product they built and released in CSE-3642 (semester 6). This course no longer builds a product from scratch; it starts from Release 1 and the team's AI feature proposal.
+- **Focus is now AI feature development:** framing the problem and success metrics, preparing data with privacy in mind, choosing an approach (prompting with structured output, retrieval-augmented generation, tool use, or classical ML), building an evaluation set and automated evals, guardrails, cost and latency control, UX for AI, observability, Release 2 and a test with real users. Reason: students now arrive with LLM API calls, prompting, retrieval, a simple agent and evaluation from CSE-3635/3636 (semester 5) and a working, deployed product from CSE-3642 (semester 6), so the whole semester can go into building one AI feature properly rather than squeezing it into the last weeks of a first build.
+- **Removed:** design, walking skeleton, first deployment and general usability work; these are now done in CSE-3642. Kept: team product, real users, documentation, individual contribution by commits, reviews, a supervised practical test and a viva.
+- **Prerequisite corrected:** the current syllabus lists CSE-3532. CSE-3642 replaces it because the course continues the CSE-3642 product (CSE-3532 remains a prerequisite of CSE-3642, so it is still required in the chain). CSE-3636 is added because the AI feature uses the LLM, retrieval and evaluation skills taught there. The co-requisite with CSE-3642 is removed since the two courses are now in different semesters.
+
+### a. Course Rationale
+
+Most new software now has some AI feature, and most of the work in building one is not calling a model but deciding whether the feature helps, measuring it, keeping it safe and keeping it affordable. In this course each team adds one or more AI features to the product it released in semester 6 and treats them as engineering work: a clear user problem and success metric, an evaluation set checked in CI, guardrails against misuse and data leaks, cost and latency limits, an interface that is honest about uncertainty, and logging that lets the team see what the feature does in production. The course ends with Release 2 tested by real users. AI is the material of the course, but the supervised practical test and viva check that every student can diagnose and improve an AI component without AI help.
+
+### b. Objectives
+
+1. Give practice in framing an AI feature around a user problem with measurable success criteria and a justified choice of approach.
+2. Develop the ability to build and integrate an AI feature into an existing product, with structured output, retrieval or tools as needed.
+3. Teach systematic evaluation of AI features with test sets, automated evals and regression checks.
+4. Build habits of safe, observable and affordable operation of AI features in production, validated with real users.
+5. Make each student's individual contribution visible and defensible.
+
+### c. Course Learning Outcomes (CLOs)
+
+| # | CLO Description | Weightage (%) |
+|---|---|---|
+| CLO1 | Formulate an AI feature for an existing product: user problem, success metrics, data and privacy limits, and a justified choice among prompting, retrieval-augmented generation, tool use and classical ML | 15 |
+| CLO2 | Implement and integrate the AI feature into the team product end to end, including structured output, retrieval or tool calls, caching, rate limits, fallbacks and AI-specific UX | 25 |
+| CLO3 | Construct an evaluation set and automated evals that measure quality, groundedness, latency and cost, and use them as regression tests for prompt and model changes | 25 |
+| CLO4 | Apply guardrails and observability to the AI feature (prompt injection, personal data, content filtering, human review, redacted logging, cost tracking), deploy Release 2 and validate it with real users | 20 |
+| CLO5 | Diagnose and improve an AI component without AI assistance, and explain one's own contribution to the code and decisions | 15 |
+
+### d. Mapping of CLO–PLO–DL–KP–EP–EA
+
+| CLO | PLO | DL | KP | EP | EA | Teaching–Learning Strategy | Assessment Strategy |
+|---|---|---|---|---|---|---|---|
+| CLO1 | PLO2, PLO3 | C5 | K5, K7 | P1, P6 | A3 | Framing workshop, design gate review | M1 design gate, viva |
+| CLO2 | PLO3, PLO5 | C6, P5 | K6 | P1, P7 | A1, A2 | Sprints with coaching, live build-along | M2–M3 milestones, final product evaluation |
+| CLO3 | PLO4, PLO5 | C5 | K6, K8 | P2, P4 | A4 | Evaluation clinic, CI demonstration | Evaluation report, practical test |
+| CLO4 | PLO6, PLO8 | C5, A3 | K7 | P2, P4 | A2, A4 | Red-team session, release review, user-test session | Safety cases, Release 2 review, user-test report |
+| CLO5 | PLO9, PLO10 | C4, A3 | K6 | – | – | Practical test, viva | Supervised practical test, individual viva |
+
+### e. Course Content
+
+**Teams and time.** The teams of 3–4 from CSE-3642 continue. Students who did not take CSE-3642 with a team (repeaters, transfers) join an existing team in week 1 or, if that is not possible, work on a teacher-supplied base product. Scheduled time is 2 hours a week, used for a short demonstration, coaching, reviews and demos. Each student is expected to spend about **4 further hours a week** on the product outside class (about 60 hours in the semester, logged against issues), and each team holds two short stand-ups a week (in person or in a channel). Work runs in three sprints (weeks 4–6, 7–10, 11–14) after a three-week framing phase.
+
+**Milestones.** M1 design gate (week 3), M2 baseline with automated evals in CI (week 6), M3 feature-complete beta in staging (week 10), Release 2 in production (week 12), M4 final evaluation report and documentation (week 14).
+
+| Week | Lab work | Deliverable or check | CLO |
+|---|---|---|---|
+| 1 | Restart from Release 1 and the AI feature proposal from CSE-3642; board and backlog updated. Problem framing: whose task the feature helps, what a good outcome is, the non-AI baseline; success metrics (task success, quality score, p95 latency target, cost-per-request ceiling) | Feature brief with success metrics | CLO1 |
+| 2 | Data: what the product holds or can collect, labelling, consent and data minimisation, personal-data inventory, synthetic data where real data is not available. First evaluation set (30–50 cases with expected outputs or a scoring rubric) committed to the repository | Data and privacy note; evaluation set v1 | CLO1, CLO3 |
+| 3 | Choosing an approach: try two options on 10 evaluation cases in a spike (LLM API with prompting and structured output; retrieval-augmented generation over the product's own data; tool use/function calling or a small agent; or a classical ML model where the task is a fixed prediction); choose provider and model (free tier or local), estimate monthly cost; ADR recording the choice | **M1: design gate** (ADR, evaluation set, cost estimate approved) | CLO1 |
+| 4 | Sprint 1: baseline behind the stub interface from Release 1. Model calls from the back end only, keys as secrets, prompt templates versioned in the repository, structured output validated with Pydantic or Zod, timeouts and retries | Baseline running in staging behind a feature flag | CLO2 |
+| 5 | Building the chosen approach. Retrieval: chunking, embeddings, pgvector with a similarity index, optional keyword (hybrid) search, answers with cited sources. Tool use: function definitions, argument validation, step limit, logged traces. Classical ML: training pipeline, model served by an endpoint | Approach working on the evaluation set | CLO2 |
+| 6 | Automated evals: an eval harness (pytest or promptfoo) with field accuracy or exact match, groundedness and citation checks, and an LLM-as-judge rubric checked against human labels on a sample; evals run in CI on every prompt, retrieval or model change. Sprint 1 review | **M2: baseline scores reported by CI** | CLO3 |
+| 7 | Sprint 2. Guardrails and safety: direct and indirect prompt injection (through retrieved documents or user content), personal-data detection and redaction, content filtering, output validation, least-privilege tools, human confirmation before any action with side effects; OWASP Top 10 for LLM Applications checklist; red-team cases added to the evaluation set | Safety cases in the evaluation set, results recorded | CLO4 |
+| 8 | **Supervised practical test** (individual, level 0, 90 min): given a small AI app and an evaluation set it fails, improve a prompt or retrieval step (for example chunk size, top-k, instructions, output schema), re-run the evals and explain in writing why the change worked | Test result | CLO5, CLO3 |
+| 9 | Latency, cost and rate limits: token budgets, response and embedding caching, smaller or local model for easy cases, batching, backoff on rate limits, fallbacks to a cheaper model or to the non-AI path when the provider fails or the free tier runs out | Latency (p50/p95) and cost-per-100-requests table | CLO2, CLO4 |
+| 10 | UX for AI: streaming responses, showing sources and uncertainty, labelling AI output, letting users edit or reject it, capturing thumbs up/down and corrections for the evaluation set. Sprint 2 review | **M3: feature-complete beta in staging** | CLO2 |
+| 11 | Sprint 3. Observability for AI calls: structured logs with prompt version, model, tokens, latency and cost, with personal data redacted; tracing (Langfuse self-hosted or OpenTelemetry); a dashboard and an alert on error-rate or cost spikes | Dashboard screenshot; redaction test | CLO4 |
+| 12 | Release 2: evals as a release gate, versioned prompts and model settings, staged rollout behind the feature flag, rollback plan, release notes, AI feature card (purpose, data, evaluation results, known limits, cost) | **Release 2 in production** | CLO2, CLO4 |
+| 13 | Test with real users: a task-based test with at least five users, or an A/B comparison with the feature flag on and off where the product has enough users; measure against the week-1 success metrics; collect feedback | User-test or A/B report | CLO4, CLO1 |
+| 14 | Fixes from the user test; re-run evals and compare with M2; final evaluation report (before/after scores, latency, cost, safety results, failure analysis); README and architecture note updated; 3-minute demo video. Sprint 3 review | **M4: final evaluation report and documentation** | CLO3, CLO4 |
+| 15 | Final demo and **individual viva** | Final evaluation | CLO2, CLO5 |
+
+**Minimum for a pass:** Release 2 is deployed or installable with at least one AI feature that runs on the team's evaluation set in CI, has at least the prompt-injection and personal-data checks in place, and each student owns at least one part of the AI feature (for example retrieval, evals, guardrails or UX) through merged, reviewed PRs. Stretch work: compare two retrieval strategies or two models on the same evaluation set; fine-tune a small open model; add a second AI feature; build an agent with more than two tools and an evaluation of its traces.
+
+**Links with other courses.** Field Work (CSE-4708) lists this course as a prerequisite in the official list; the department accepts taking the two in the same semester. The product is what students discuss in the interview-style General Viva (CSE-4822), and it may continue into CSE-4800 Project/Thesis.
+
+### f. Marks Distribution
+
+| Component | Marks |
+|---|---|
+| Attendance | 10 |
+| Continuous evaluation: M1 design gate (week 3) | 5 |
+| Continuous evaluation: M2 and M3 milestones (5 + 5) | 10 |
+| Continuous evaluation: weekly progress (issues, logged hours, commits, reviews, AI disclosure log) | 10 |
+| Continuous evaluation: supervised practical test (week 8) | 15 |
+| Final: AI feature in Release 2 (working integration, guardrails, fallbacks, UX, observability) | 15 |
+| Final: evaluation report (evaluation set, automated evals in CI, before/after scores, latency, cost, safety results) | 10 |
+| Final: user-test or A/B report, AI feature card and demo video | 5 |
+| Final: individual viva | 20 |
+| **Total** | **100** |
+
+Higher-order share: about 85 of the 90 non-attendance marks. Individual marks may be moderated by commit and review evidence and peer assessment; a student who cannot explain their own code and evaluation results in the viva receives no product marks.
+
+### g. Tools, environment and AI-use level
+
+The team's existing stack from CSE-3642 (web or mobile, Docker, GitHub Actions, PostgreSQL). AI additions: PostgreSQL with pgvector; an LLM provider's free tier, or small open-weight models run locally with Ollama (a small instruction model and an embedding model run on ordinary lab PCs, slowly but adequately for development); Python or TypeScript SDKs of the chosen provider; optionally LangChain or LlamaIndex; scikit-learn for classical ML; pytest or promptfoo for evals; Langfuse (self-hosted) or OpenTelemetry for tracing.
+
+**Cost.** No student needs a payment card. Teams use free tiers or local models first. The department provides a shared API key, used through a department proxy with a spending cap per team, as a fallback for teams whose free tier runs out; keys are never committed or shipped in a client. A lab server with one GPU would help for local models but is not required.
+
+| Component | AI-use level |
+|---|---|
+| Product and AI feature work, evals, reports | 3 (AI is the material; AI coding help disclosed in PRs and in the team's AI disclosure log) |
+| Supervised practical test, viva | 0 |
+
+### h. Learning Materials
+
+**Text books**
+1. Chip Huyen, *AI Engineering: Building Applications with Foundation Models*, O'Reilly, 2025.
+2. Chip Huyen, *Designing Machine Learning Systems*, O'Reilly, 2022.
+
+**Reference books**
+1. Titus Winters, Tom Manshreck and Hyrum Wright, *Software Engineering at Google*, O'Reilly, 2020 (free online).
+
+**Official documentation**
+OpenAI API documentation; Anthropic API documentation; Google Gemini API documentation; Ollama documentation; Hugging Face documentation (Transformers, sentence-transformers); LangChain or LlamaIndex documentation; pgvector documentation; promptfoo and Langfuse documentation; OWASP Top 10 for LLM Applications.
+
 ## CSE-4708 — Field Work
 
 | Semester | ISCED | Credit Hours | Contact Hours/Week | Type | Prerequisite | Co-requisite |
 |---|---|---|---|---|---|---|
-| 7 | 0031 | 1 | 3 weeks full-time block (90–100 logged hours) | Core, Engineering | Core courses of CSE (in practice: CSE-3642 and CSE-3644 completed) | None |
+| 7 | 0031 | 1 | 3 weeks full-time block (90–100 logged hours) | Core, Engineering | CSE-3644 Software Development 2 Lab (as listed; taken in the same semester, accepted by the department); CSE-3642 completed | None |
 
 ### What changes
 
@@ -4894,7 +4915,7 @@ The host's tools; for modes C and D: GitHub, a video-call tool, the department l
 
 | Semester | ISCED | Credit Hours | Contact Hours/Week | Type | Prerequisite | Co-requisite |
 |---|---|---|---|---|---|---|
-| 7 (part 1) and 8 (part 2) | 0619 | 4 (1 + 3) | 2 in semester 7; 6 in semester 8 (supervised project time) | Core, Engineering | Completion of core courses in CSE | None |
+| 7 (part 1) and 8 (part 2) | 0619 | 4 (1 + 3) | None scheduled (the course list shows 2 + 6 hours of supervision) | Core, Engineering | Completion of core courses in CSE | None |
 
 ### What changes
 
@@ -4902,6 +4923,7 @@ The host's tools; for modes C and D: GitHub, a video-call tool, the department l
 - **Added: two routes with clear minimum evidence.** An *engineering project* must have a repository with real history, automated tests, CI, a deployed or reproducible system and architecture documentation, built for a real client, user group or dataset. A *research thesis* must have a literature review, a method, experiments against baselines, reproducible code and a paper-style report. Without such minimums, projects vary too much in quality.
 - **Added: individual assessment** inside every phase (45 of 100 marks), including a supervised individual technical check at pre-defence and an individual viva at final defence, so that each student's grade reflects their own work.
 - **Added:** AI-use levels and disclosure; a link to CSE-4708 Field Work, which may be done with the project's client or in its domain.
+- **Linked:** the proposal phase builds on the draft proposal written in CSE-4750 Technical Writing and Presentation (semester 6), and the research route uses the paper-writing, LaTeX and referencing practice taught there.
 
 ### a. Course Rationale
 
@@ -4988,6 +5010,158 @@ GitHub (student plan), CI (GitHub Actions), Docker, free cloud tiers, Overleaf, 
 4. The Turing Way: handbook for reproducible, ethical and collaborative data science (free online; research route).
 5. ACM Code of Ethics and Professional Conduct (2018); IEEE Reference Guide.
 6. Department Project/Thesis handbook: rubrics for each phase, report template, peer-assessment form (to be updated by the project committee).
+
+## CSE-4822 — General Viva
+
+| Semester | ISCED | Credit Hours | Contact Hours/Week | Type | Prerequisite | Co-requisite |
+|---|---|---|---|---|---|---|
+| 7 (moved from 8) | 0031 | 1 | None scheduled | Core, Engineering | Core courses of semesters 1–6 (corrected from "completion of the core courses", since the viva now falls in semester 7) | None |
+
+### What changes
+
+- **Moved** from semester 8 to semester 7, so that students receive structured interview feedback a year before graduation, while they apply for internships and jobs, and can act on it in semester 8. The scope is fixed at the semester 1–6 courses.
+- **Restructured as an industry-style interview programme:** the final assessment is a sequence of rounds modelled on real hiring: CV, GitHub and portfolio screening; a live coding round explained aloud; core-subject technical questions; a deep-dive on the student's own team product and Field Work; and a behavioural round.
+- **Added: industry interviewers.** Each panel includes an alumnus or partner-company engineer alongside a faculty member. The faculty member is always present and is the accountable examiner who records the mark.
+- **Removed:** the one hour of weekly review classes. The course has no scheduled contact hours; the core content is taught in the courses themselves. Preparation is through a published competency list and sample questions, peer and faculty mock interviews, and optional workshops.
+- **Kept:** a comprehensive individual oral assessment across the core of CSE, a shared rubric so that panels give comparable marks, and the sessional pattern (attendance 10, continuous 40, final 50).
+
+### a. Course Rationale
+
+Most graduates of the programme enter the software industry through interviews that test the same things in the same order: a screened CV and portfolio, a live problem solved aloud, questions on fundamentals, a discussion of something the candidate built, and a conversation about how they work with others. Students who meet this format for the first time in a real interview often perform below their ability. The General Viva uses the format to check, in a structured and comparable way, that each student can explain and apply the core of the discipline and defend their own work, and gives every student two rounds of feedback and a panel experience with practising engineers before they apply for jobs.
+
+### b. Objectives
+
+1. Assess integrated understanding of the semester 1–6 core of CSE through questions of the kind asked in technical interviews.
+2. Assess the ability to solve a problem aloud and to explain and defend one's own engineering work.
+3. Prepare students for industry hiring through mock interviews with feedback and contact with industry interviewers.
+4. Develop professional self-presentation: an accurate CV, GitHub profile and portfolio, and professional conduct in interviews.
+
+### c. Course Learning Outcomes (CLOs)
+
+| # | CLO Description | Weightage (%) |
+|---|---|---|
+| CLO1 | Present a CV, GitHub profile and portfolio that give accurate, checkable evidence of one's skills and contributions | 10 |
+| CLO2 | Solve a data-structures-and-algorithms problem aloud and in code, stating the approach, complexity and edge cases | 25 |
+| CLO3 | Explain core concepts of programming, data structures and algorithms, databases, operating systems, networks, software engineering and web, basic security and AI, and apply them to scenario questions | 30 |
+| CLO4 | Explain and defend the design decisions, own contribution, testing and limitations of one's team product and Field Work | 20 |
+| CLO5 | Answer behavioural questions with specific examples and conduct oneself professionally under questioning | 15 |
+
+### d. Mapping of CLO–PLO–DL–KP–EP–EA
+
+| CLO | PLO | DL | KP | EP | EA | Teaching–Learning Strategy | Assessment Strategy |
+|---|---|---|---|---|---|---|---|
+| CLO1 | PLO10, PLO12 | A3 | – | – | – | CV and GitHub workshop, written review | CV/portfolio review, screening round |
+| CLO2 | PLO2 | C3, C4, P4 | K3 | P1 | – | Interview drills from Competitive Programming 2, peer mock interviews | Mock interviews, technical round |
+| CLO3 | PLO1, PLO2 | C2, C4 | K2–K4, K6 | P3 | – | Competency list, sample questions, self-study, mock interviews | Mock interviews, core-subject round |
+| CLO4 | PLO3, PLO11 | C5 | K5, K6 | P3 | A3 | Project-explanation practice | Mock interview 2, project deep-dive round |
+| CLO5 | PLO9, PLO10 | A3, A4 | – | – | A2 | Behavioural workshop (STAR method), feedback after mocks | All interviews, behavioural round |
+
+### e. Course Content
+
+#### Competencies and scope
+
+The department publishes the competency list and about ten sample questions per competency in week 1. The question and problem banks themselves (about 30 questions per competency and about 60 coding problems, at three levels) are kept by the viva committee, reviewed each year by the teachers of the related courses and the industry advisory group, and not released.
+
+| Round | Competency | Source courses (semesters 1–6) | Examples of what is asked |
+|---|---|---|---|
+| (a) Screening | CV, GitHub, portfolio | CSE-4750, project courses | Is every claim backed by a repository, commit history or deployed link? Can the student explain any line of the CV? |
+| (b) Technical | Live coding and problem solving | CSE-1121, CSE-1221, CSE-2321, CSE-2421, CSE-1230, CSE-2430 | Arrays and strings, hashing, two pointers, stacks and queues, trees, graphs (BFS/DFS), sorting, binary search, simple dynamic programming; at the level of the Competitive Programming 2 interview drills |
+| (c) Core subjects | Programming | CSE-1121, CSE-1221 | Memory and pointers, recursion, OOP principles, debugging a given snippet |
+| | Data structures and algorithms | CSE-2321, CSE-2421 | Choosing a structure, complexity, trade-offs between algorithms |
+| | Databases | CSE-2423 | Schema design, normalisation, joins, indexes, transactions and isolation |
+| | Operating systems | CSE-3631 | Processes and threads, scheduling, synchronisation, deadlock, virtual memory, containers |
+| | Computer networks | CSE-3525, CSE-3633 | TCP/IP layers, what happens when a URL is opened, DNS, HTTP/HTTPS, TLS |
+| | Software engineering and web | CSE-3532, CSE-3529, CSE-3641 | REST design, testing, CI/CD, version control, architecture trade-offs |
+| | Basic security | CSE-3532, CSE-3633, CSE-3641 | Password storage, SQL injection, XSS, authentication and sessions, HTTPS (Computer Security itself is in semester 7 and is not examined) |
+| | Basic AI | CSE-3635 | Search, train/test split, overfitting, evaluation metrics, limits of an AI feature in a product |
+| (d) Project deep-dive | Own team product and Field Work | CSE-3642, CSE-3644, CSE-4708 | Architecture, why this database or framework, how it was tested and deployed, the AI feature and its evaluation, the student's own commits, what they would change; what they did and learned in Field Work |
+| (e) Behavioural/HR | Teamwork, communication, professional conduct | All | A conflict in the team and how it was resolved; a missed deadline; receiving critical feedback; an ethical concern at work |
+
+Field Work (CSE-4708) normally runs in the break between semesters 6 and 7, so it is available for the deep-dive. A student whose Field Work is scheduled after the semester-7 examinations is asked about the team product only.
+
+#### Structure of the panel interview (weeks 13–15)
+
+Round (a) is done before the interview: the faculty member and the industry interviewer of the student's panel read the final CV, GitHub profile and portfolio (submitted in week 12) and score them on the rubric. The interview itself takes **40 minutes per student**, followed by 5 minutes of scoring:
+
+1. Round (b) technical, 15 minutes: one coding problem from the bank, solved on a lab PC in a plain editor (no AI completion, no internet) in C++, Java or Python, explaining aloud; follow-up on complexity, edge cases and a variation.
+2. Round (c) core subjects, 10 minutes: three questions from three different core competencies, at least one a scenario question joining two areas.
+3. Round (d) project deep-dive, 10 minutes: the student shows the repository and explains the product; the panel picks one module and asks about design, tests and the student's own commits; brief questions on Field Work.
+4. Round (e) behavioural, 5 minutes: two questions from the behavioural bank.
+
+#### Rubric
+
+Each criterion is scored on the levels below by both panel members; the faculty member records the agreed level. A round's mark is the average level of its criteria divided by 4, multiplied by the round's marks (section f).
+
+| Criterion (round) | 0 — Not shown | 1 — Weak | 2 — Developing | 3 — Competent (hire-ready) | 4 — Strong |
+|---|---|---|---|---|---|
+| CV and portfolio evidence (a) | Missing or claims not supported | Generic CV; repositories empty or not the student's | Claims mostly supported; weak presentation | Accurate, specific, every claim linked to evidence | As 3, plus clear impact and a well-documented portfolio piece |
+| Problem understanding and approach (b) | No workable approach | Brute force only, with help | Workable approach after hints | Efficient approach found with little help; alternatives mentioned | Optimal approach, compared with alternatives unprompted |
+| Code correctness (b) | No running code | Code with major errors | Runs on the main case, misses edge cases | Correct, readable, edge cases handled | As 3, tested aloud with own cases; clean structure |
+| Complexity and explaining aloud (b) | Cannot state complexity or reasoning | Complexity wrong; silent coding | Complexity right with prompting; partial narration | Correct complexity; reasoning narrated throughout | As 3, and handles the variation quickly |
+| Core knowledge (c) | No relevant answer | Fragments of recall, with errors | Correct with prompting | Correct and clearly explained without prompting | Correct, explained and applied to a scenario or connected to another area |
+| Design and trade-offs in own product (d) | Cannot explain the product | Describes features only | Explains design when led | Explains design choices, tests and limitations | As 3, with alternatives weighed and improvements proposed |
+| Own contribution (d) | Cannot show own work | Contribution unclear or contradicted by history | Shows own work, explains it partly | Explains own commits and decisions in detail | As 3, and explains how own part fits the whole system |
+| Behavioural answers (e) | No relevant answer | Vague or hypothetical | A real example, poorly structured | Specific example: situation, action, result, lesson | As 3, with honest reflection and evidence of change |
+| Communication and conduct (all) | Unprofessional or unintelligible | Hard to follow; guesses presented as facts | Understandable, some imprecision | Clear, precise, honest about what one does not know | As 3, and adapts the explanation to the listener |
+
+Communication and conduct is scored once for the whole interview and counted in round (e). The industry interviewer also writes a short note for the student ("strengths", "what to improve before applying"), which is given as feedback and does not change the mark.
+
+#### Schedule by week of the semester
+
+| Week | Activity | Check or deliverable | CLO |
+|---|---|---|---|
+| 1 | Orientation (two hours, hall or online): purpose, rounds, rubric, competency list and sample questions published; self-assessment; peer mock-interview groups of three formed | Self-assessment sheet; practice log opened in the student's Git repository | CLO1–CLO5 |
+| 2–4 | CV, GitHub profile and portfolio preparation; optional workshop on CVs and GitHub profiles; weekly peer mock interviews (one student interviews, one answers, one observes with the rubric) | CV, GitHub profile and portfolio link submitted (week 4); peer mocks in practice log | CLO1, CLO2, CLO3 |
+| 5–7 | **Mock interview 1** with a faculty member (25 minutes: coding problem and core questions), written feedback on the rubric; CV/portfolio review returned | Mock interview 1; CV review | CLO2, CLO3, CLO5 |
+| 8–9 | Targeted practice on weak areas; optional workshops: coding aloud, explaining your project, behavioural answers (STAR) | Practice log; revised CV | CLO2, CLO4, CLO5 |
+| 10–12 | **Mock interview 2** in full format (40 minutes), faculty with alumni volunteers where available; industry-interviewer briefing and calibration; final CV, GitHub and portfolio submitted for screening (week 12) | Mock interview 2; final CV and portfolio | CLO1–CLO5 |
+| 13–15 | **Panel interviews** (screening scored in advance, then rounds b–e); written feedback to each student after results | Panel interview | CLO1–CLO5 |
+
+Every passing student must be able to solve an easy interview problem in working code while explaining it, answer core questions correctly with some prompting, and explain their own contribution to their team product. Stretch for strong students: medium-level problems in the technical round and system-level scenario questions.
+
+#### Logistics for 200–300 students
+
+- **Panels and slots:** a 45-minute slot (40 minutes of interview, 5 of scoring) gives 8 students per panel per working day (09:00–16:00 with breaks). Six panels interview 48 students a day, so an intake of 250 needs about 5–6 days and an intake of 300 about 6–7 days, spread over weeks 13–15 (with up to 15 working days available, panels can run on alternate days around other teaching). Each panel has its own lab PC for the coding round.
+- **Mock interviews:** mock 1 (25 minutes) and mock 2 (40 minutes) for 250 students need about 105 and 170 interviewer-hours. With 20–25 faculty members this is 5–8 hours each per round, spread over three weeks, with alumni volunteers taking part in mock 2 alongside a faculty member.
+- **Panel composition:** one faculty member (chair and examiner) and one industry interviewer; a second faculty member may join where industry interviewers are short. A faculty member is on every panel at all times; no student is interviewed by an industry interviewer alone, and only the faculty member enters marks. Where the two panel members' levels differ by more than one, the faculty member decides and notes the reason.
+- **Recruiting industry interviewers:** the viva committee asks alumni (through the alumni association) and partner companies (including Field Work hosts) in semester 6 for engineers with at least two years of experience; about 6 industry interviewers a day, so 20–30 people per intake, each giving one or two days. Remote participation by video is allowed for the industry member while the faculty member and student are in the room. The department gives a certificate of appreciation and an honorarium if the budget allows.
+- **Briefing:** a one-hour online briefing in weeks 10–12 covers the scope (semester 1–6 courses only), the rounds and timing, the rubric with calibration on two recorded mock interviews, and rules: no questions on personal matters, religion, family or politics; no job offers or recruiting during the interview; declaring any conflict of interest (for example a relative or a current intern); confidentiality of the question bank and of student marks.
+- **Fairness:** problems and questions are drawn from the banks by the faculty member, rotated across panels and days so that questions do not leak; panel averages are compared after the first day and moderated by the viva committee if a panel differs markedly.
+
+### f. Marks Distribution
+
+| Component | Marks |
+|---|---|
+| Attendance (orientation, scheduled mock interviews, and workshops booked) | 10 |
+| Continuous evaluation: CV, GitHub and portfolio review (week 4) | 5 |
+| Continuous evaluation: mock interview 1 with feedback (supervised, level 0) | 15 |
+| Continuous evaluation: mock interview 2 with feedback (supervised, level 0) | 15 |
+| Continuous evaluation: practice log (peer mock interviews and follow-up on feedback) | 5 |
+| Final: round (a) CV, GitHub and portfolio screening | 5 |
+| Final: round (b) technical, live coding explained aloud | 15 |
+| Final: round (c) core-subject questions | 15 |
+| Final: round (d) project and Field Work deep-dive | 10 |
+| Final: round (e) behavioural round, including communication and conduct | 5 |
+| **Total** | **100** |
+
+All final rounds are individual. If the university does not require attendance marks for a course without scheduled classes, the 10 attendance marks are added to the panel interview in proportion. If the university requires a single final examination for this course, the mock interviews and CV review become unmarked preparation and the panel interview carries all examination marks, with the round weights above scaled in proportion. Higher-order share: about 65 of the 90 non-attendance marks are for problem solving, application of concepts to scenarios and defence of design decisions.
+
+### g. Tools, environment and AI-use level
+
+Lab PCs with a plain editor and compilers for C++, Java and Python (internet and AI completion disabled) for the coding round; a whiteboard; GitHub for the practice log and portfolio; a video-call tool for remote industry interviewers; a shared spreadsheet or form for rubric scores. All free.
+
+| Component | AI-use level |
+|---|---|
+| CV/portfolio review and screening, mock interviews, all panel rounds | 0 (the CV and portfolio must describe the student's own work accurately; AI may be used for proofreading the CV only, and the student must be able to defend every line) |
+| Preparation and practice log | AI tools may be used to generate practice questions and explain answers; this is not assessed |
+
+### h. Learning Materials
+
+1. Gayle Laakmann McDowell, *Cracking the Coding Interview*, 6th ed., CareerCup, 2015.
+2. Antti Laaksonen, *Guide to Competitive Programming*, 2nd ed., Springer, 2020.
+3. Alex Xu, *System Design Interview – An Insider's Guide*, Volume 1, independently published, 2020 (selected chapters, for explaining one's own product's architecture; system design is not a separate round).
+4. The text books of the semester 1–6 core courses (CSE-1221, CSE-2321, CSE-2421, CSE-2423, CSE-3631, CSE-3633, CSE-3641, CSE-3635).
+5. Department General Viva competency list, sample questions, rubric and industry-interviewer briefing notes (maintained by the viva committee).
 
 
 ---
@@ -5108,131 +5282,6 @@ No special software. Licence scanning with a free tool (for example the GitHub d
 
 **Official documents**
 ACM Code of Ethics and Professional Conduct (2018); IEEE Code of Ethics; Regulation (EU) 2016/679 (GDPR); the Bangladesh cyber-security and data-protection laws in force (official gazette texts); UNESCO Recommendation on the Ethics of Artificial Intelligence (2021); NIST AI Risk Management Framework 1.0 (2023); W3C WCAG 2.2; Open Source Initiative licence texts and choosealicense.com.
-
-## CSE-4822 — General Viva
-
-| Semester | ISCED | Credit Hours | Contact Hours/Week | Type | Prerequisite | Co-requisite |
-|---|---|---|---|---|---|---|
-| 8 | 0031 | 1 | 1 | Core, Engineering | Completion of the core courses | None |
-
-### What changes
-
-- **Kept:** a comprehensive oral examination by a faculty panel across the core of CSE, preceded by weekly review sessions and mock vivas.
-- **Restructured:** the topic list is replaced by a question bank organised around seven core competencies: programming and problem solving, data structures and algorithms, databases, operating systems, computer networks, software engineering (including web development), and the student's own project. A shared rubric replaces open-ended marking, so that different panels give comparable marks.
-- **Added:** one short technical-interview-style problem, solved and explained aloud, in every viva. This is the format students will face in job interviews.
-- **Assessment** now follows the sessional pattern (attendance 10, continuous 40, final 50) instead of mid-term 20 and final viva 70; the mock vivas carry more weight because they are where students improve.
-
-### a. Course Rationale
-
-At the end of the programme, students should be able to explain the core of their discipline, connect ideas from different courses, reason through an unfamiliar problem aloud and defend their own project. These are also the abilities tested in technical interviews. The General Viva checks them in a structured, comparable way and, through mock vivas with feedback, helps students prepare for interviews.
-
-### b. Objectives
-
-1. Assess integrated understanding of the core of CSE.
-2. Assess the ability to reason through a problem aloud.
-3. Prepare students for technical interviews through practice and feedback.
-
-### c. Course Learning Outcomes (CLOs)
-
-| # | CLO Description | Weightage (%) |
-|---|---|---|
-| CLO1 | Explain core concepts of programming, data structures and algorithms, databases, operating systems, networks and software engineering accurately | 35 |
-| CLO2 | Apply and connect knowledge from several areas to answer scenario questions (for example, why a web request is slow) | 25 |
-| CLO3 | Solve a short technical problem aloud, stating the approach, complexity and edge cases | 20 |
-| CLO4 | Explain and defend the design decisions of one's own final-year project | 10 |
-| CLO5 | Communicate clearly and precisely under questioning | 10 |
-
-### d. Mapping of CLO–PLO–DL–KP–EP–EA
-
-| CLO | PLO | DL | KP | EP | EA | Teaching–Learning Strategy | Assessment Strategy |
-|---|---|---|---|---|---|---|---|
-| CLO1 | PLO1 | C2 | K2–K4 | – | – | Review sessions, question bank | Mock vivas, panel viva |
-| CLO2 | PLO2 | C4 | K4, K6 | P3 | – | Scenario practice | Mock vivas, panel viva |
-| CLO3 | PLO2 | C3, C4 | K3 | P1 | – | Interview-problem practice in pairs | Mock viva 2, panel viva |
-| CLO4 | PLO3 | C5 | K5 | – | – | Project briefing practice | Panel viva |
-| CLO5 | PLO10 | A3 | – | – | – | Feedback after each mock viva | All vivas |
-
-### e. Course Content
-
-#### Question bank and competencies
-
-The department keeps a question bank of about 30 questions per competency, at three levels (explain, apply, connect), reviewed each year by the teachers of the related courses. Students see the competency list and sample questions, not the bank.
-
-| Competency | Examples of what is asked |
-|---|---|
-| 1. Programming and problem solving | Memory and pointers, recursion, OOP principles, debugging a given snippet |
-| 2. Data structures and algorithms | Choosing a structure, complexity, sorting and searching, graphs, dynamic programming |
-| 3. Databases | Normalisation, joins, indexes and query plans, transactions and isolation |
-| 4. Operating systems | Processes and threads, scheduling, synchronisation, memory, containers |
-| 5. Computer networks | TCP/IP layers, what happens when a URL is opened, DNS, HTTP/HTTPS, TLS |
-| 6. Software engineering and web | Testing, CI/CD, REST design, architecture trade-offs, security basics |
-| 7. Own project | Problem, design choices, evaluation, own contribution, limitations |
-
-#### Structure of the panel viva (about 20 minutes per student)
-
-1. Own project (3 minutes).
-2. Four questions, one drawn at random from each of four different competencies 1–6 (10 minutes).
-3. One short interview-style problem, for example "find the first repeated element in a stream" or "design a rate limiter's data structure": the student explains the approach, complexity and edge cases, writing pseudocode on a board if needed (7 minutes).
-
-#### Weekly plan (1 hour a week)
-
-| Week | Activity | Check | CLO |
-|---|---|---|---|
-| 1 | Orientation: competencies, rubric, sample questions; self-assessment | Self-assessment sheet | CLO5 |
-| 2 | Competency 1 review and question practice in pairs | Practice log | CLO1, CLO2 |
-| 3 | Competency 2 review | Practice log | CLO1, CLO2 |
-| 4 | Competency 2: interview problems aloud | Practice log | CLO3 |
-| 5 | Competency 3 review | Practice log | CLO1, CLO2 |
-| 6 | Competency 4 review | Practice log | CLO1, CLO2 |
-| 7 | **Mock viva 1** (competencies 1–4) with written feedback | Mock viva 1 | CLO1, CLO2, CLO5 |
-| 8 | Competency 5 review | Practice log | CLO1, CLO2 |
-| 9 | Competency 6 review | Practice log | CLO1, CLO2 |
-| 10 | Scenario questions that join several competencies | Practice log | CLO2 |
-| 11 | Interview problems aloud | Practice log | CLO3 |
-| 12 | Explaining one's own project in three minutes | Practice log | CLO4, CLO5 |
-| 13 | **Mock viva 2** (full format, including an interview problem) | Mock viva 2 | All |
-| 14 | Feedback review and targeted practice | Practice log | All |
-| 15 | **Panel viva** (may be held in the examination period) | Final viva | All |
-
-#### Rubric (applied to each question)
-
-| Score | Meaning |
-|---|---|
-| 0 | No relevant answer |
-| 1 | Fragments of recall, with errors |
-| 2 | Correct with prompting |
-| 3 | Correct and clearly explained without prompting |
-| 4 | Correct, explained, and applied or connected to another area or to practice |
-
-Communication (clarity, precision, honesty about what one does not know) is scored separately on the same scale.
-
-### f. Marks Distribution
-
-| Component | Marks |
-|---|---|
-| Attendance | 10 |
-| Continuous evaluation: mock viva 1 (supervised, level 0) | 15 |
-| Continuous evaluation: mock viva 2 (supervised, level 0) | 15 |
-| Continuous evaluation: weekly practice log | 10 |
-| Final: panel viva (project 5, competency questions 25, interview problem 15, communication 5) | 50 |
-| **Total** | **100** |
-
-Higher-order share: about 60 of the 90 non-attendance marks require application, analysis or problem solving. With an intake of 250 and six panels of three teachers, the panel viva takes about three working days.
-
-### g. Tools, environment and AI-use level
-
-Whiteboard or paper for the interview problem. Students may use AI tools to generate practice questions while preparing.
-
-| Component | AI-use level |
-|---|---|
-| Weekly practice | 1 (AI as tutor) |
-| Mock vivas, panel viva | 0 |
-
-### h. Learning Materials
-
-1. The text books of the core courses (CSE-1221, CSE-2321, CSE-2421, CSE-2423, CSE-3631, CSE-3633, CSE-3641).
-2. Gayle Laakmann McDowell, *Cracking the Coding Interview*, 6th ed., CareerCup, 2015.
-3. Department General Viva question samples and rubric (to be maintained by the viva committee).
 
 
 ---

@@ -15,13 +15,13 @@ from build_site import build_site as _build_site
 
 SEM = [
  ('Semester 1', ['CSE-1121','CSE-1122','EEE-1121','EEE-1122']),
- ('Semester 2', ['CSE-1221','CSE-1222','CSE-1223','CSE-1230','EEE-1221','EEE-1222']),
- ('Semester 3', ['CSE-2321','CSE-2322','CSE-2323','CSE-2324','CSE-2340','CSE-4750']),
+ ('Semester 2', ['CSE-1221','CSE-1222','CSE-1230','EEE-1221','EEE-1222']),
+ ('Semester 3', ['CSE-2321','CSE-2322','CSE-2323','CSE-2324','CSE-2340','CSE-1223']),
  ('Semester 4', ['CSE-2421','CSE-2422','CSE-2423','CSE-2424','CSE-2430','CSE-3532','CSE-4745','CSE-4746']),
  ('Semester 5', ['CSE-3521','CSE-3523','CSE-3524','CSE-3525','CSE-3529','CSE-3635','CSE-3636','EEE-2421','EEE-2422']),
- ('Semester 6', ['CSE-3631','CSE-3632','CSE-3633','CSE-3634','CSE-3641','CSE-3642','CSE-3644','CSE-2427']),
- ('Semester 7', ['CSE-4743','CSE-4744','CSE-3527','CSE-3528','CSE-4741','CSE-4742','CSE-4747','CSE-4708','CSE-4800']),
- ('Semester 8', ['CSE-4805','CSE-4822']),
+ ('Semester 6', ['CSE-3631','CSE-3632','CSE-3633','CSE-3634','CSE-3641','CSE-3642','CSE-2427','CSE-4750']),
+ ('Semester 7', ['CSE-4743','CSE-4744','CSE-3527','CSE-3528','CSE-4741','CSE-4742','CSE-4747','CSE-3644','CSE-4708','CSE-4800','CSE-4822']),
+ ('Semester 8', ['CSE-4805']),
  ('Optional: Software and Cloud', ['CSE-4849','CSE-4850','CSE-4819','CSE-4820','CSE-4845','CSE-4846']),
  ('Optional: AI and Data', ['CSE-4877','CSE-4878','CSE-4871','CSE-4872','CSE-4875','CSE-4876','CSE-4867','CSE-4868']),
  ('Optional: Networks and Reliable Systems', ['CSE-4851','CSE-4852','CSE-4823','CSE-4824']),

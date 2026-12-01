@@ -2,7 +2,7 @@
 
 **Status.** These courses belong to other departments. This note does not rewrite their synopses. It states what the CSE department recommends the offering departments consider, with the semester moves already set in `../00-revised-plan.md`. All items below are **recommendations to the offering departments**, to be agreed with their course coordinators. Content and examples are the offering department's decision.
 
-Semester placement (revised): PHY-1101 in S1, PHY-1201 and PHY-1204 in S2, ME-2412 in S1 (moved from S4), CHEM-2301 in S3. Credits and contact hours are unchanged.
+Semester placement (revised): PHY-1101 in S1, PHY-1201 and PHY-1204 in S2, ME-2412 in S1 (moved from S4), CHEM-2301 in S6 (moved from S3). Credits and contact hours are unchanged.
 
 ---
 
@@ -71,7 +71,7 @@ Existing synopsis: experiments on electricity, sound and properties of matter (W
 
 ---
 
-## CHEM-2301 Chemistry [S3, 3 cr]
+## CHEM-2301 Chemistry [S6, moved from S3, 3 cr]
 
 Existing synopsis: periodic table, chemical bonds, transition elements, electrochemistry, solutions and colligative properties, chemical equilibrium, kinetics, surface chemistry and colloids.
 
@@ -88,7 +88,7 @@ Existing synopsis: periodic table, chemical bonds, transition elements, electroc
 
 **(c) Topics that can be shortened.** Long treatment of transition and inner-transition element properties, detailed colligative-property calculations, distribution law and solvent extraction, adsorption isotherm derivations, preparation of colloids.
 
-**(d) Delivery approach.** Use computing-related examples (smartphone battery, power bank, chip manufacturing steps). Use PhET (battery, molecule and reaction simulations) and virtual-lab simulations to replace unavailable wet labs. Take a short visit or video of an e-waste recycling process where possible. A shared case study with CSE-4805 or EEE-2421 on battery safety and e-waste could be set once per year.
+**(d) Delivery approach.** Students now take the course in their third year, after the electronics, microcontroller and instrumentation courses, so examples can build on hardware they have used. Use computing-related examples (smartphone battery, power bank, chip manufacturing steps). Use PhET (battery, molecule and reaction simulations) and virtual-lab simulations to replace unavailable wet labs. Take a short visit or video of an e-waste recycling process where possible. A shared case study with CSE-4805 or EEE-2421 on battery safety and e-waste could be set once per year.
 
 ---
 
